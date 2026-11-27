@@ -1,0 +1,1732 @@
+{
+  "list": "awesome-tech-leadership-jobs",
+  "generated_at": "2026-11-24T18:45:38+00:00",
+  "jobs": [
+    {
+      "id": "6b05cc2ae1f561eb4b0c9849",
+      "company": "OneTrust",
+      "title": "Senior Manager, Software Engineering",
+      "locations": [
+        "San Francisco, California"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 166875,
+        "annual_max": 250313,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 166875.0,
+        "max": 250313.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-24T14:54:26.000",
+      "last_checked_at": "2026-11-24T17:40:59.122",
+      "apply_url": "https://job-boards.greenhouse.io/onetrust/jobs/8405002",
+      "job_url": "https://jobsglitch.com/jobs/6b05cc2ae1f561eb4b0c9849",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b04e740535f54e954c7e2ee",
+      "company": "Pinterest",
+      "title": "Engineering Manager II, Database and Indexer Platform",
+      "locations": [
+        "San Francisco, CA, US; Palo Alto, CA, US"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 208454,
+        "annual_max": 364795,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 208454.0,
+        "max": 364795.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-24T00:08:58.000",
+      "last_checked_at": "2026-11-24T15:02:52.859",
+      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8269069",
+      "job_url": "https://jobsglitch.com/jobs/6b04e740535f54e954c7e2ee",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b04d227535f54e954c3cdd2",
+      "company": "Perplexity",
+      "title": "Engineering Manager (Agent Verticals)",
+      "locations": [
+        "San Francisco"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 300000,
+        "annual_max": 485000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 300000.0,
+        "max": 485000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-23T23:46:42.354",
+      "last_checked_at": "2026-11-24T12:24:37.484",
+      "apply_url": "https://jobs.ashbyhq.com/Perplexity/a2c00e70-8d38-441a-8633-ff1dbfbc94ee",
+      "job_url": "https://jobsglitch.com/jobs/6b04d227535f54e954c3cdd2",
+      "source": "ashby"
+    },
+    {
+      "id": "6b04e76f535f54e954c7ea19",
+      "company": "Seon",
+      "title": "Engineering Manager, Performance Engineering",
+      "locations": [
+        "Budapest"
+      ],
+      "countries": [
+        "Hungary"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "HUF",
+        "band": "200k+",
+        "min": 25443408.0,
+        "max": 34423430.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-23T17:56:41.607",
+      "last_checked_at": "2026-11-24T01:25:04.047",
+      "apply_url": "https://jobs.ashbyhq.com/seon/a5880a4c-1768-4575-996c-5cd31e405217",
+      "job_url": "https://jobsglitch.com/jobs/6b04e76f535f54e954c7ea19",
+      "source": "ashby"
+    },
+    {
+      "id": "6b04c46a535f54e954bfe68c",
+      "company": "Dave",
+      "title": "Senior Manager, Data Engineering",
+      "locations": [
+        "United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 208000,
+        "annual_max": 269000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 208000.0,
+        "max": 269000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-23T17:46:40.918",
+      "last_checked_at": "2026-11-24T11:25:53.391",
+      "apply_url": "https://jobs.ashbyhq.com/dave/ed4f702f-db09-4c03-a379-59cdc765a198",
+      "job_url": "https://jobsglitch.com/jobs/6b04c46a535f54e954bfe68c",
+      "source": "ashby"
+    },
+    {
+      "id": "6b053c1a69b03041db9cd3e9",
+      "company": "Charm Industrial",
+      "title": "Senior Director of Engineering",
+      "locations": [
+        "Fort Lupton, CO"
+      ],
+      "countries": [
+        "China"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 200000,
+        "annual_max": 267600,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 200000.0,
+        "max": 267600.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-23T17:21:39.872",
+      "last_checked_at": "2026-11-24T07:26:18.210",
+      "apply_url": "https://jobs.lever.co/charmindustrial/6f5c1333-8683-4083-bb65-b6fabd574366",
+      "job_url": "https://jobsglitch.com/jobs/6b053c1a69b03041db9cd3e9",
+      "source": "lever"
+    },
+    {
+      "id": "6b04c9be535f54e954c165e7",
+      "company": "Checkr",
+      "title": "Engineering Manager, Verifications",
+      "locations": [
+        "Denver, Colorado, United States; San Francisco, California, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 233000,
+        "annual_max": 274000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 233000.0,
+        "max": 274000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-23T17:00:04.000",
+      "last_checked_at": "2026-11-24T12:48:58.392",
+      "apply_url": "https://job-boards.greenhouse.io/checkr/jobs/8396603",
+      "job_url": "https://jobsglitch.com/jobs/6b04c9be535f54e954c165e7",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b04d1eb535f54e954c3bbdb",
+      "company": "Rundoo",
+      "title": "Head of Engineering",
+      "locations": [
+        "San Mateo, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 295000,
+        "annual_max": 295000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 295000.0,
+        "max": 295000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-23T16:12:46.874",
+      "last_checked_at": "2026-11-24T17:53:37.285",
+      "apply_url": "https://jobs.ashbyhq.com/rundoo/bfc9214a-db2a-4186-b6fb-7a4819e31720",
+      "job_url": "https://jobsglitch.com/jobs/6b04d1eb535f54e954c3bbdb",
+      "source": "ashby"
+    },
+    {
+      "id": "6b043975992725a58fa13159",
+      "company": "Newfire Global Partners",
+      "title": "Manager, Software Engineering",
+      "locations": [
+        "US"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 145000,
+        "annual_max": 174000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 145000.0,
+        "max": 174000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-23T13:02:45.420",
+      "last_checked_at": "2026-11-24T01:05:02.464",
+      "apply_url": "https://newfireglobal.pinpointhq.com/en/postings/9ded2111-f666-4aa4-905a-625046da24c3",
+      "job_url": "https://jobsglitch.com/jobs/6b043975992725a58fa13159",
+      "source": "pinpoint"
+    },
+    {
+      "id": "6b0404eb31087af55edb866e",
+      "company": "Miaplaza",
+      "title": "Hands-on Engineering Manager (C#/Vue)",
+      "locations": [
+        "Remote job",
+        "Fully Remote, Berlin, Germany"
+      ],
+      "countries": [
+        "France",
+        "Germany"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "EUR",
+        "band": "75k-100k",
+        "min": 82000.0,
+        "max": 140000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-22T00:01:41.000",
+      "last_checked_at": "2026-11-24T17:27:13.958",
+      "apply_url": "https://miaplaza.recruitee.com/o/hands-on-engineering-manager-cvue",
+      "job_url": "https://jobsglitch.com/jobs/6b0404eb31087af55edb866e",
+      "source": "recruitee"
+    },
+    {
+      "id": "6b01099cc626fc9d72ba2754",
+      "company": "Lyra Health",
+      "title": "Director, Security Engineering",
+      "locations": [
+        "United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 180000,
+        "annual_max": 247500,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 180000.0,
+        "max": 247500.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-21T00:29:50.519",
+      "last_checked_at": "2026-11-24T05:54:05.743",
+      "apply_url": "https://jobs.lever.co/lyrahealth/a5d2473e-6975-4603-9c82-722a906b5778",
+      "job_url": "https://jobsglitch.com/jobs/6b01099cc626fc9d72ba2754",
+      "source": "lever"
+    },
+    {
+      "id": "6b00e40dc626fc9d72b2a734",
+      "company": "Curri",
+      "title": "Engineering Manager",
+      "locations": [
+        "Remote"
+      ],
+      "countries": null,
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 185000,
+        "annual_max": 250000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 185000.0,
+        "max": 250000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-20T21:49:41.148",
+      "last_checked_at": "2026-11-24T07:52:04.862",
+      "apply_url": "https://jobs.ashbyhq.com/curri/c9a15a08-ca80-414f-b61e-ad56e5e6dca8",
+      "job_url": "https://jobsglitch.com/jobs/6b00e40dc626fc9d72b2a734",
+      "source": "ashby"
+    },
+    {
+      "id": "6b00b65a2253388919fa0150",
+      "company": "OpenAI",
+      "title": "Manager, Data Engineering, Trust & Safety",
+      "locations": [
+        "San Francisco"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 459000,
+        "annual_max": 536000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 459000.0,
+        "max": 536000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-20T19:47:11.226",
+      "last_checked_at": "2026-11-23T11:45:46.627",
+      "apply_url": "https://jobs.ashbyhq.com/openai/019170f9-ae56-49fc-8450-f505d39180bb",
+      "job_url": "https://jobsglitch.com/jobs/6b00b65a2253388919fa0150",
+      "source": "ashby"
+    },
+    {
+      "id": "6b04062a31087af55edc18fb",
+      "company": "Lansweeper",
+      "title": "Senior Software Engineering Manager",
+      "locations": [
+        "Alicante, Comunidad Valenciana, Spain"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "EUR",
+        "band": "50k-75k",
+        "min": 66095.0,
+        "max": 99143.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-20T19:23:13.000",
+      "last_checked_at": "2026-11-24T18:20:27.512",
+      "apply_url": "https://careers.lansweeper.com/o/senior-software-engineering-manager",
+      "job_url": "https://jobsglitch.com/jobs/6b04062a31087af55edc18fb",
+      "source": "recruitee"
+    },
+    {
+      "id": "6b00f28ec626fc9d72b55aa6",
+      "company": "MeridianLink",
+      "title": "Director, Software Engineering - Consumer Portal",
+      "locations": [
+        "US Remote"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 167778,
+        "annual_max": 262200,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 167778.0,
+        "max": 262200.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-20T17:57:44.165",
+      "last_checked_at": "2026-11-24T09:09:43.369",
+      "apply_url": "https://jobs.ashbyhq.com/meridianlink/b81d3423-bb51-4e88-99ec-18fab781c8c1",
+      "job_url": "https://jobsglitch.com/jobs/6b00f28ec626fc9d72b55aa6",
+      "source": "ashby"
+    },
+    {
+      "id": "6b008e3d2253388919f1468f",
+      "company": "OpenAI",
+      "title": "Engineering Manager, Robotics Embedded Systems",
+      "locations": [
+        "San Francisco"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 385000,
+        "annual_max": 445000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 385000.0,
+        "max": 445000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-20T17:28:23.866",
+      "last_checked_at": "2026-11-23T11:45:46.627",
+      "apply_url": "https://jobs.ashbyhq.com/openai/70cfa7de-bf97-41e3-9784-8e123439a1d8",
+      "job_url": "https://jobsglitch.com/jobs/6b008e3d2253388919f1468f",
+      "source": "ashby"
+    },
+    {
+      "id": "6afe3a2c8c7862e217585afd",
+      "company": "Lucidworks",
+      "title": "Senior Engineering Manager, Search Intelligence & Data Science",
+      "locations": [
+        "Remote - US"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 190000,
+        "annual_max": 265000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 190000.0,
+        "max": 265000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-18T20:58:14.273",
+      "last_checked_at": "2026-11-24T15:25:18.959",
+      "apply_url": "https://jobs.lever.co/lucidworks/eecd3f26-6c6a-45cb-ab43-bfc25f940359",
+      "job_url": "https://jobsglitch.com/jobs/6afe3a2c8c7862e217585afd",
+      "source": "lever"
+    },
+    {
+      "id": "6afde8d174be5ce36ebffbed",
+      "company": "PAR Technology",
+      "title": "Director of Engineering, Point of Sale",
+      "locations": [
+        "Remote - Texas",
+        "Remote - Colorado",
+        "Remote - Georgia",
+        "Remote - North Carolina",
+        "Remote - Minnesota",
+        "Remote - Pennsylvania",
+        "Remote - New York",
+        "Remote - Illinois"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 200000,
+        "annual_max": 270000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 200000.0,
+        "max": 270000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-18T17:24:47.593",
+      "last_checked_at": "2026-11-24T09:26:23.541",
+      "apply_url": "https://jobs.ashbyhq.com/PAR%20Technology/2c689a7a-54a7-4dd0-babd-4f9ff518818d",
+      "job_url": "https://jobsglitch.com/jobs/6afde8d174be5ce36ebffbed",
+      "source": "ashby"
+    },
+    {
+      "id": "6afddb2e74be5ce36ebd2f1b",
+      "company": "Ditto",
+      "title": "Engineering Manager, Query Engine and Storage",
+      "locations": [
+        "Remote (Atlanta, Washington DC, San Francisco,"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 187000,
+        "annual_max": 283000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 187000.0,
+        "max": 283000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-18T16:55:21.510",
+      "last_checked_at": "2026-11-24T15:29:27.373",
+      "apply_url": "https://jobs.ashbyhq.com/ditto/cc821eb7-4c6d-473b-8e25-4d9f4e380ce3",
+      "job_url": "https://jobsglitch.com/jobs/6afddb2e74be5ce36ebd2f1b",
+      "source": "ashby"
+    },
+    {
+      "id": "6aff6922ef67776c32d6bf40",
+      "company": "Reveleer",
+      "title": "Director, AI Product Management",
+      "locations": [
+        "United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 160000,
+        "annual_max": 180000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 160000.0,
+        "max": 180000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-18T15:27:47.284",
+      "last_checked_at": "2026-11-20T12:37:28.212",
+      "apply_url": "https://reveleer.breezy.hr/p/403539da7f1b-director-ai-product-management",
+      "job_url": "https://jobsglitch.com/jobs/6aff6922ef67776c32d6bf40",
+      "source": "breezyhr"
+    },
+    {
+      "id": "6afd433fb0fb8f268f87ae0c",
+      "company": "Vesta Innovations Inc.",
+      "title": "Engineering Manager",
+      "locations": [
+        "Remote",
+        "United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 240000,
+        "annual_max": 280000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 240000.0,
+        "max": 280000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-18T01:04:32.168",
+      "last_checked_at": "2026-11-24T09:27:23.075",
+      "apply_url": "https://jobs.ashbyhq.com/vesta/82f995aa-103a-486a-b7a0-a9335b036455",
+      "job_url": "https://jobsglitch.com/jobs/6afd433fb0fb8f268f87ae0c",
+      "source": "ashby"
+    },
+    {
+      "id": "6aff7775ef67776c32dd3c04",
+      "company": "Aroma360",
+      "title": "Chief Technology Officer",
+      "locations": [
+        "Miami, Florida, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 175000,
+        "annual_max": 250000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 175000.0,
+        "max": 250000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-17T21:03:23.665",
+      "last_checked_at": "2026-11-20T10:26:22.615",
+      "apply_url": "https://aroma360.breezy.hr/p/4ae535f1744a-chief-technology-officer",
+      "job_url": "https://jobsglitch.com/jobs/6aff7775ef67776c32dd3c04",
+      "source": "breezyhr"
+    },
+    {
+      "id": "6afd95854bf18928270df6bc",
+      "company": "Gallatin",
+      "title": "Senior Engineering Manager",
+      "locations": [
+        "El Segundo, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 220000,
+        "annual_max": 280000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 220000.0,
+        "max": 280000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-17T19:57:58.051",
+      "last_checked_at": "2026-11-24T09:24:03.447",
+      "apply_url": "https://jobs.ashbyhq.com/gallatin/a65b47ac-af20-462a-ba98-c6bfca2e57a8",
+      "job_url": "https://jobsglitch.com/jobs/6afd95854bf18928270df6bc",
+      "source": "ashby"
+    },
+    {
+      "id": "6afc135960e7e1f8764e65f9",
+      "company": "Noto",
+      "title": "Founding Engineering Manager",
+      "locations": [
+        "New York City"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 210000,
+        "annual_max": 250000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 210000.0,
+        "max": 250000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-17T04:52:20.744",
+      "last_checked_at": "2026-11-24T14:57:09.697",
+      "apply_url": "https://jobs.ashbyhq.com/noto/d68fbde5-e897-4cd6-8f77-a8a8aaef7ea2",
+      "job_url": "https://jobsglitch.com/jobs/6afc135960e7e1f8764e65f9",
+      "source": "ashby"
+    },
+    {
+      "id": "6afbe3af60e7e1f876403123",
+      "company": "Airbnb",
+      "title": "Engineering Manager, External Search & AI Optimization",
+      "locations": [
+        "Remote - USA"
+      ],
+      "countries": [
+        "Tanzania"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 212000,
+        "annual_max": 265000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 212000.0,
+        "max": 265000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-17T00:52:32.000",
+      "last_checked_at": "2026-11-24T10:48:57.449",
+      "apply_url": "https://careers.airbnb.com/positions/8394382?gh_jid=8394382",
+      "job_url": "https://jobsglitch.com/jobs/6afbe3af60e7e1f876403123",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6afc0ff760e7e1f8764c06c8",
+      "company": "Lambda",
+      "title": "Engineering Manager, Kubernetes Control Plane - Lambda Kubernetes Service",
+      "locations": [
+        "San Francisco Office (Fremont St)",
+        "Bellevue Office"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 297000,
+        "annual_max": 440000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 297000.0,
+        "max": 440000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T23:31:42.405",
+      "last_checked_at": "2026-11-24T06:56:35.859",
+      "apply_url": "https://jobs.ashbyhq.com/Lambda/c5f5ab3e-f7c9-48b2-b8f0-3d71e5fc18d8",
+      "job_url": "https://jobsglitch.com/jobs/6afc0ff760e7e1f8764c06c8",
+      "source": "ashby"
+    },
+    {
+      "id": "6afbe3af60e7e1f876403127",
+      "company": "Airbnb",
+      "title": "Engineering Manager, Machine Learning",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 220000,
+        "annual_max": 265000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 220000.0,
+        "max": 265000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T23:01:53.000",
+      "last_checked_at": "2026-11-24T10:48:57.449",
+      "apply_url": "https://careers.airbnb.com/positions/8393726?gh_jid=8393726",
+      "job_url": "https://jobsglitch.com/jobs/6afbe3af60e7e1f876403127",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6afb906860e7e1f8762af32d",
+      "company": "Ava Labs",
+      "title": "Senior Engineering Manager, PEG",
+      "locations": [
+        "Remote (USA)"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 309245,
+        "annual_max": 386556,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 309245.0,
+        "max": 386556.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T22:48:16.870",
+      "last_checked_at": "2026-11-24T11:09:22.552",
+      "apply_url": "https://jobs.ashbyhq.com/ava-labs/3390c091-12df-4b17-8b2b-9e3d642d7832",
+      "job_url": "https://jobsglitch.com/jobs/6afb906860e7e1f8762af32d",
+      "source": "ashby"
+    },
+    {
+      "id": "6afc12b260e7e1f8764df8cc",
+      "company": "Mercor",
+      "title": "Engineering Manager, Fraud & Compliance",
+      "locations": [
+        "New York City"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 250000,
+        "annual_max": 400000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 250000.0,
+        "max": 400000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T22:46:11.282",
+      "last_checked_at": "2026-11-24T04:07:53.931",
+      "apply_url": "https://jobs.ashbyhq.com/mercor/e4dcca45-05ac-4a3a-beee-9c89384ad085",
+      "job_url": "https://jobsglitch.com/jobs/6afc12b260e7e1f8764df8cc",
+      "source": "ashby"
+    },
+    {
+      "id": "6afc12b260e7e1f8764df8c7",
+      "company": "Mercor",
+      "title": "Engineering Manager, Applied AI",
+      "locations": [
+        "New York City"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 250000,
+        "annual_max": 400000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 250000.0,
+        "max": 400000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T22:28:18.372",
+      "last_checked_at": "2026-11-24T04:07:53.931",
+      "apply_url": "https://jobs.ashbyhq.com/mercor/094e2827-9fb1-49dd-a8a6-e0d4554d4293",
+      "job_url": "https://jobsglitch.com/jobs/6afc12b260e7e1f8764df8c7",
+      "source": "ashby"
+    },
+    {
+      "id": "6afbcc3d60e7e1f8763ab139",
+      "company": "Toshiba Global Commerce Solutions - External",
+      "title": "Manager, Software Engineering II",
+      "locations": [
+        "Durham, NC"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 130000,
+        "annual_max": 200000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 130000.0,
+        "max": 200000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T21:24:11.000",
+      "last_checked_at": "2026-11-23T12:01:47.536",
+      "apply_url": "https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5296718007",
+      "job_url": "https://jobsglitch.com/jobs/6afbcc3d60e7e1f8763ab139",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6afba30560e7e1f87630a8ec",
+      "company": "OneTrust",
+      "title": "Director, Product Management",
+      "locations": [
+        "San Francisco, California"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 227100,
+        "annual_max": 302800,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 227100.0,
+        "max": 302800.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T21:15:37.000",
+      "last_checked_at": "2026-11-24T17:40:59.122",
+      "apply_url": "https://job-boards.greenhouse.io/onetrust/jobs/8394217",
+      "job_url": "https://jobsglitch.com/jobs/6afba30560e7e1f87630a8ec",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6afba30560e7e1f87630a8ed",
+      "company": "OneTrust",
+      "title": "Director, Product Management",
+      "locations": [
+        "Atlanta, Georgia"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 194100,
+        "annual_max": 258800,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 194100.0,
+        "max": 258800.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T21:11:23.000",
+      "last_checked_at": "2026-11-24T17:40:59.122",
+      "apply_url": "https://job-boards.greenhouse.io/onetrust/jobs/8328582",
+      "job_url": "https://jobsglitch.com/jobs/6afba30560e7e1f87630a8ed",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6afbb32a60e7e1f876357243",
+      "company": "Roblox",
+      "title": "Software Engineering Manager - 2D Engine",
+      "locations": [
+        "San Mateo, CA, United States"
+      ],
+      "countries": [
+        "Philippines"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 293800,
+        "annual_max": 343340,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 293800.0,
+        "max": 343340.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T20:59:50.000",
+      "last_checked_at": "2026-11-24T17:29:21.958",
+      "apply_url": "https://careers.roblox.com/jobs/8394163?gh_jid=8394163",
+      "job_url": "https://jobsglitch.com/jobs/6afbb32a60e7e1f876357243",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6afbca0160e7e1f8763a3050",
+      "company": "The New York Times",
+      "title": "Engineering Manager, Games - Audience",
+      "locations": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 160000,
+        "annual_max": 190000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 160000.0,
+        "max": 190000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T20:47:59.000",
+      "last_checked_at": "2026-11-24T03:55:45.538",
+      "apply_url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4752916005",
+      "job_url": "https://jobsglitch.com/jobs/6afbca0160e7e1f8763a3050",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6afbc29860e7e1f876386ace",
+      "company": "Stitch Fix",
+      "title": "Director of Engineering, Client Lifecycle",
+      "locations": [
+        "Remote, USA"
+      ],
+      "countries": [
+        "Italy"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 176300,
+        "annual_max": 294000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 176300.0,
+        "max": 294000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T19:55:14.000",
+      "last_checked_at": "2026-11-24T06:57:56.533",
+      "apply_url": "https://www.stitchfix.com/careers/jobs?gh_jid=8256674&gh_jid=8256674",
+      "job_url": "https://jobsglitch.com/jobs/6afbc29860e7e1f876386ace",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6afc17ea60e7e1f87651d20c",
+      "company": "Blackpoint Cyber",
+      "title": "Director of Engineering, Detection & Response",
+      "locations": [
+        "Remote - United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 240000,
+        "annual_max": 263000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 240000.0,
+        "max": 263000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T19:52:15.383",
+      "last_checked_at": "2026-11-24T07:54:37.640",
+      "apply_url": "https://jobs.ashbyhq.com/Blackpoint%20Cyber/7fe3cf7c-540d-4b22-8366-300ec0feb356",
+      "job_url": "https://jobsglitch.com/jobs/6afc17ea60e7e1f87651d20c",
+      "source": "ashby"
+    },
+    {
+      "id": "6afba84460e7e1f87631fbf1",
+      "company": "PatientPoint",
+      "title": "Engineering Manager, Network Engineering",
+      "locations": [
+        "Remote, US"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 115708,
+        "annual_max": 184120,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 115708.0,
+        "max": 184120.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T19:11:16.000",
+      "last_checked_at": "2026-11-24T06:25:03.598",
+      "apply_url": "https://job-boards.greenhouse.io/patientpoint/jobs/4754587005",
+      "job_url": "https://jobsglitch.com/jobs/6afba84460e7e1f87631fbf1",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6afc0f4660e7e1f8764b8667",
+      "company": "OpenAI",
+      "title": "Data Engineering Manager, Devices",
+      "locations": [
+        "San Francisco"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 459000,
+        "annual_max": 536000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 459000.0,
+        "max": 536000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T18:44:15.687",
+      "last_checked_at": "2026-11-23T11:45:46.627",
+      "apply_url": "https://jobs.ashbyhq.com/openai/2d1901e0-e5ad-4c2e-88f8-dd9d21257f62",
+      "job_url": "https://jobsglitch.com/jobs/6afc0f4660e7e1f8764b8667",
+      "source": "ashby"
+    },
+    {
+      "id": "6afbd97760e7e1f8763def3f",
+      "company": "Zoro",
+      "title": "Sr. Manager, Software Engineering",
+      "locations": [
+        "Chicago, Illinois, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 136800,
+        "annual_max": 228000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 136800.0,
+        "max": 228000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T18:21:55.000",
+      "last_checked_at": "2026-11-24T10:21:39.244",
+      "apply_url": "https://www.zoro.com/careers/jobs?gh_jid=4729910006",
+      "job_url": "https://jobsglitch.com/jobs/6afbd97760e7e1f8763def3f",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6afba4d860e7e1f87630f7da",
+      "company": "Oportun",
+      "title": "Senior Director of Product Management",
+      "locations": [
+        "Remote  - US"
+      ],
+      "countries": null,
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 174900,
+        "annual_max": 279800,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 174900.0,
+        "max": 279800.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T18:04:56.000",
+      "last_checked_at": "2026-11-24T01:07:24.272",
+      "apply_url": "https://job-boards.greenhouse.io/oportun/jobs/4754599005",
+      "job_url": "https://jobsglitch.com/jobs/6afba4d860e7e1f87630f7da",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6afb9e5d60e7e1f8762f7e0f",
+      "company": "NMI",
+      "title": "Engineering Manager",
+      "locations": [
+        "Remote, US"
+      ],
+      "countries": null,
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 150000,
+        "annual_max": 180000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 150000.0,
+        "max": 180000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T16:16:55.000",
+      "last_checked_at": "2026-11-23T11:42:15.089",
+      "apply_url": "https://job-boards.greenhouse.io/nmi/jobs/5480459008",
+      "job_url": "https://jobsglitch.com/jobs/6afb9e5d60e7e1f8762f7e0f",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6afbcda660e7e1f8763b045e",
+      "company": "Navan",
+      "title": "Head of Applied AI Engineering",
+      "locations": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 172800,
+        "annual_max": 384000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 172800.0,
+        "max": 384000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T15:17:11.000",
+      "last_checked_at": "2026-11-24T13:03:41.045",
+      "apply_url": "https://navan.com/careers/openings?gh_jid=8393050",
+      "job_url": "https://jobsglitch.com/jobs/6afbcda660e7e1f8763b045e",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6afb37df60e7e1f876258aee",
+      "company": "Iovance Biotherapeutics",
+      "title": "Director, AI Product Engineering",
+      "locations": [
+        "Remote"
+      ],
+      "countries": null,
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 270000,
+        "annual_max": 290000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 270000.0,
+        "max": 290000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T14:22:37.000",
+      "last_checked_at": "2026-11-24T06:06:41.670",
+      "apply_url": "https://job-boards.greenhouse.io/iovancebiotherapeutics/jobs/5480083008",
+      "job_url": "https://jobsglitch.com/jobs/6afb37df60e7e1f876258aee",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6afb2d5860e7e1f876238288",
+      "company": "Grafana Labs",
+      "title": "Engineering Manager - Grafana Productivity",
+      "locations": [
+        "United States (Remote)"
+      ],
+      "countries": [
+        "United States",
+        "Canada"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 189374,
+        "annual_max": 227249,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 189374.0,
+        "max": 227249.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-16T09:36:51.000",
+      "last_checked_at": "2026-11-24T08:23:44.393",
+      "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256088004",
+      "job_url": "https://jobsglitch.com/jobs/6afb2d5860e7e1f876238288",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6afa8d7064d46c1ef1fee527",
+      "company": "Replay",
+      "title": "Head of Product",
+      "locations": [
+        "New York"
+      ],
+      "countries": null,
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 200000,
+        "annual_max": 300000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 200000.0,
+        "max": 300000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-15T16:58:04.519",
+      "last_checked_at": "2026-11-24T15:38:17.452",
+      "apply_url": "https://jobs.ashbyhq.com/sunset/0793731f-4997-46ea-ad5e-2f4134520a1e",
+      "job_url": "https://jobsglitch.com/jobs/6afa8d7064d46c1ef1fee527",
+      "source": "ashby"
+    },
+    {
+      "id": "6afa0d4c88b8390c0be5030a",
+      "company": "Google",
+      "title": "Software Engineering Manager, Core Integrated Systems",
+      "locations": [
+        "Kirkland, WA, USA",
+        "San Jose, CA, USA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 207000,
+        "annual_max": 300000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 207000.0,
+        "max": 300000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-13T08:08:58.000",
+      "last_checked_at": "2026-11-16T06:37:31.323",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/106171070041465542-software-engineering-manager-core-integrated-systems",
+      "job_url": "https://jobsglitch.com/jobs/6afa0d4c88b8390c0be5030a",
+      "source": "google"
+    },
+    {
+      "id": "6af741986b99b4e4b3d6e78d",
+      "company": "Terabase Energy",
+      "title": "Software Engineering Manager",
+      "locations": [
+        "Denver, Colorado, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 145000,
+        "annual_max": 180000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 145000.0,
+        "max": 180000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-13T00:00:00.000",
+      "last_checked_at": "2026-11-24T17:10:20.182",
+      "apply_url": "https://apply.workable.com/j/7CA9F2F7F8/apply",
+      "job_url": "https://jobsglitch.com/jobs/6af741986b99b4e4b3d6e78d",
+      "source": "workable"
+    },
+    {
+      "id": "6afc58c2e1dcebb7b8e1c333",
+      "company": "ISI Enterprises",
+      "title": "AI Engineering Manager",
+      "locations": [],
+      "countries": null,
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 150000,
+        "annual_max": 190000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 150000.0,
+        "max": 190000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-13T00:00:00.000",
+      "last_checked_at": "2026-11-20T17:29:23.145",
+      "apply_url": "https://isienterprises.applytojob.com/apply/BEQ9sUvDbS/AI-Engineering-Manager",
+      "job_url": "https://jobsglitch.com/jobs/6afc58c2e1dcebb7b8e1c333",
+      "source": "jazzhr"
+    },
+    {
+      "id": "6afb9bc760e7e1f8762eaa7d",
+      "company": "Walmart",
+      "title": "Group Director, Software Engineering - Ads Measurement, Audiences, and Targeting",
+      "locations": [
+        "Sunnyvale, CA, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 254000,
+        "annual_max": 481000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 254000.0,
+        "max": 481000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-13T00:00:00.000",
+      "last_checked_at": "2026-11-17T00:11:51.361",
+      "apply_url": "https://careers.walmart.com/us/en/jobs/R-2709569",
+      "job_url": "https://jobsglitch.com/jobs/6afb9bc760e7e1f8762eaa7d",
+      "source": "walmart"
+    },
+    {
+      "id": "6afa0c3f88b8390c0be4da23",
+      "company": "Google",
+      "title": "Software Engineering Manager, Remote Direct Memory Access Networking",
+      "locations": [
+        "Sunnyvale, CA, USA"
+      ],
+      "countries": null,
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 207000,
+        "annual_max": 300000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 207000.0,
+        "max": 300000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-12T11:37:56.000",
+      "last_checked_at": "2026-11-16T06:37:31.323",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/84688004404126406-software-engineering-manager-remote-direct-memory-access-networking",
+      "job_url": "https://jobsglitch.com/jobs/6afa0c3f88b8390c0be4da23",
+      "source": "google"
+    },
+    {
+      "id": "6afa155888b8390c0be5b88c",
+      "company": "1003 Abbott Laboratories",
+      "title": "IT Director, Data Product Management & Governance",
+      "locations": [
+        "United States - Illinois - Waukegan"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 149300,
+        "annual_max": 298700,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 149300.0,
+        "max": 298700.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-12T00:00:00.000",
+      "last_checked_at": "2026-11-16T05:30:15.667",
+      "apply_url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Illinois---Waukegan/IT-Director--Data-Product-Management---Governance_31167050",
+      "job_url": "https://jobsglitch.com/jobs/6afa155888b8390c0be5b88c",
+      "source": "workday"
+    },
+    {
+      "id": "6afa877d88b8390c0be9e043",
+      "company": "Google",
+      "title": "Director, Engineering, Maps and Views XP",
+      "locations": [
+        "Mountain View, CA, USA",
+        "Seattle, WA, USA"
+      ],
+      "countries": [
+        "United States",
+        "India"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 307000,
+        "annual_max": 427000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 307000.0,
+        "max": 427000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-11T23:08:48.000",
+      "last_checked_at": "2026-11-16T04:33:32.188",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/79949899562394310-director-engineering-maps-and-views-xp",
+      "job_url": "https://jobsglitch.com/jobs/6afa877d88b8390c0be9e043",
+      "source": "google"
+    },
+    {
+      "id": "6afb932460e7e1f8762bad4c",
+      "company": "Spotify",
+      "title": "VP, Head of Product - Advertising",
+      "locations": [
+        "New York, NY"
+      ],
+      "countries": null,
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 373310,
+        "annual_max": 533300,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 373310.0,
+        "max": 533300.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-10T22:25:44.672",
+      "last_checked_at": "2026-11-24T10:51:51.638",
+      "apply_url": "https://jobs.lever.co/spotify/1a1c0754-29b1-4651-a399-3c078866b9d0",
+      "job_url": "https://jobsglitch.com/jobs/6afb932460e7e1f8762bad4c",
+      "source": "lever"
+    },
+    {
+      "id": "6afb932460e7e1f8762bad4b",
+      "company": "Spotify",
+      "title": "VP, Head of Engineering - Advertising",
+      "locations": [
+        "New York, NY"
+      ],
+      "countries": null,
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 384952,
+        "annual_max": 549932,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 384952.0,
+        "max": 549932.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-10T22:22:47.131",
+      "last_checked_at": "2026-11-24T10:51:51.638",
+      "apply_url": "https://jobs.lever.co/spotify/2c51f265-b95b-4b47-b467-e0fdc7744b5c",
+      "job_url": "https://jobsglitch.com/jobs/6afb932460e7e1f8762bad4b",
+      "source": "lever"
+    },
+    {
+      "id": "6afaea564a5901cba78e9d65",
+      "company": "US00 Agilent Technologies Inc",
+      "title": "Director of Software Engineering",
+      "locations": [
+        "US-CA-Santa Clara",
+        "Option to Work Remote in United States"
+      ],
+      "countries": null,
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 184800,
+        "annual_max": 346500,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 184800.0,
+        "max": 346500.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-10T00:00:00.000",
+      "last_checked_at": "2026-11-16T11:34:47.925",
+      "apply_url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Director-of-Software-Engineering_4040780",
+      "job_url": "https://jobsglitch.com/jobs/6afaea564a5901cba78e9d65",
+      "source": "workday"
+    },
+    {
+      "id": "6af2e3ea6b99b4e4b3967cba",
+      "company": "Fortune Brands",
+      "title": "Director, Product Management - Showroom",
+      "locations": [
+        "Deerfield",
+        "ILLINOIS",
+        "United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 140000,
+        "annual_max": 220000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 140000.0,
+        "max": 220000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-06T20:16:25.000",
+      "last_checked_at": "2026-11-24T07:15:40.577",
+      "apply_url": "https://jobs.smartrecruiters.com/FortuneBrands/744000160293929-director-product-management-showroom",
+      "job_url": "https://jobsglitch.com/jobs/6af2e3ea6b99b4e4b3967cba",
+      "source": "smartrecruiters"
+    },
+    {
+      "id": "6af429b76b99b4e4b3a5f391",
+      "company": "Actionstep",
+      "title": "Engineering Director- AI Products",
+      "locations": [
+        "Denver, Colorado, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 200000,
+        "annual_max": 225000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 200000.0,
+        "max": 225000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-05T00:00:00.000",
+      "last_checked_at": "2026-11-24T17:57:43.926",
+      "apply_url": "https://apply.workable.com/j/E4EAEDB800/apply",
+      "job_url": "https://jobsglitch.com/jobs/6af429b76b99b4e4b3a5f391",
+      "source": "workable"
+    },
+    {
+      "id": "6af429b76b99b4e4b3a5f38f",
+      "company": "Actionstep",
+      "title": "Engineering Director- Accounting Platform",
+      "locations": [
+        "Denver, Colorado, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 200000,
+        "annual_max": 225000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 200000.0,
+        "max": 225000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-05T00:00:00.000",
+      "last_checked_at": "2026-11-24T17:57:43.926",
+      "apply_url": "https://apply.workable.com/j/3D39CE59C6/apply",
+      "job_url": "https://jobsglitch.com/jobs/6af429b76b99b4e4b3a5f38f",
+      "source": "workable"
+    },
+    {
+      "id": "6af51d2e6b99b4e4b3c255d5",
+      "company": "Scout Clean Energy",
+      "title": "Senior Director, Engineering",
+      "locations": [
+        "Boulder, Colorado, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 220000,
+        "annual_max": 250000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 220000.0,
+        "max": 250000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-03T00:00:00.000",
+      "last_checked_at": "2026-11-24T17:08:19.880",
+      "apply_url": "https://apply.workable.com/j/8711E41D18/apply",
+      "job_url": "https://jobsglitch.com/jobs/6af51d2e6b99b4e4b3c255d5",
+      "source": "workable"
+    },
+    {
+      "id": "6af7e6540f1db57d3c6a0966",
+      "company": "FutureSearch",
+      "title": "Head of Product",
+      "locations": [
+        "London, England, United Kingdom"
+      ],
+      "countries": [
+        "United Kingdom",
+        "United States",
+        "Germany"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 160000,
+        "annual_max": 240000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 160000.0,
+        "max": 240000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-10-29T00:00:00.000",
+      "last_checked_at": "2026-11-23T14:35:47.841",
+      "apply_url": "https://apply.workable.com/j/9B837C29E4/apply",
+      "job_url": "https://jobsglitch.com/jobs/6af7e6540f1db57d3c6a0966",
+      "source": "workable"
+    },
+    {
+      "id": "6afae4d34a5901cba78cc90c",
+      "company": "Feanix Biotechnologies",
+      "title": "Director, Software Engineering",
+      "locations": [
+        "Remote"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 240000,
+        "annual_max": 270000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 240000.0,
+        "max": 270000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-10-28T17:56:14.000",
+      "last_checked_at": "2026-11-24T15:56:48.602",
+      "apply_url": "https://www.feanixbio.com/feanix-jobs?gh_jid=4471106009",
+      "job_url": "https://jobsglitch.com/jobs/6afae4d34a5901cba78cc90c",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6afaa42c64d46c1ef103080e",
+      "company": "SendCutSend Inc [175255]",
+      "title": "Director - Engineering",
+      "locations": [
+        "USA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 280000,
+        "annual_max": 400000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 280000.0,
+        "max": 400000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-10-28T16:28:52.000",
+      "last_checked_at": "2026-11-23T13:12:53.094",
+      "apply_url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4478270/sendcutsend-inc-175255/director-engineering",
+      "job_url": "https://jobsglitch.com/jobs/6afaa42c64d46c1ef103080e",
+      "source": "paylocity"
+    },
+    {
+      "id": "6afafed64a5901cba79383d9",
+      "company": "Blackboard",
+      "title": "VP, Software Engineering",
+      "locations": [
+        "United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 225507,
+        "annual_max": 338261,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 225507.0,
+        "max": 338261.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-10-28T00:00:00.000",
+      "last_checked_at": "2026-11-24T00:01:34.563",
+      "apply_url": "https://jobs.jobvite.com/anthology/job/okl1Afw0/apply",
+      "job_url": "https://jobsglitch.com/jobs/6afafed64a5901cba79383d9",
+      "source": "jobvite"
+    }
+  ]
+}
