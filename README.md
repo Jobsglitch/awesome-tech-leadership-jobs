@@ -2,10 +2,12 @@
 
 Engineering manager, director, head of engineering or product, VP, CTO and CPO roles where the employer states the pay, taken from companies' own career pages and rebuilt every day. Closed roles drop off.
 
-**59 roles at 50 companies.** Rebuilt 29 November 2026, 14:37 UTC from jobs posted in the last 30 days. Pay is per year unless marked.
+**61 roles at 50 companies.** Rebuilt 30 November 2026, 17:28 UTC from jobs posted in the last 30 days. Pay is per year unless marked.
 
 | Company | Role | Location | Pay | Posted | Links |
 |---|---|---|---|---|---|
+| Perplexity | Engineering Manager (Agent Engine) | San Francisco | $300k–$485k | Nov 30 | [Apply](https://jobs.ashbyhq.com/Perplexity/9f00b1f1-f32c-40ec-a513-bed3a3c6da8d) · [Check my fit](https://jobsglitch.com/jobs/6b0d5b235d0cdf7dec0a8202?utm_source=github&utm_medium=list&utm_campaign=awesome-tech-leadership-jobs) |
+| Netskope | Sr. Director, Engineering, DSPM | Santa Clara, California, United States | $180k–$366k | Nov 29 | [Apply](https://www.netskope.com/company/careers/open-positions/?gh_jid=8427850) · [Check my fit](https://jobsglitch.com/jobs/6b0c756ad6cb5413858d2492?utm_source=github&utm_medium=list&utm_campaign=awesome-tech-leadership-jobs) |
 | Double | Engineering Manager (BR based only) | São Paulo/Belo Horizonte (Remote) | $90k–$170k | Nov 27 | [Apply](https://jobs.ashbyhq.com/double/0ace607e-5930-4733-81a7-e5ec88a10346) · [Check my fit](https://jobsglitch.com/jobs/6b0a1957ea6c3bd12624c648?utm_source=github&utm_medium=list&utm_campaign=awesome-tech-leadership-jobs) |
 | Align Technology | Manager, Software Engineering | EMEA-Spain | €71k–€98k | Nov 27 | [Apply](https://jobs.aligntech.com/en/postings/a85028e7-d6b4-49d6-83c1-532b47f8238c) · [Check my fit](https://jobsglitch.com/jobs/6b09273d26fa9ee04b195c90?utm_source=github&utm_medium=list&utm_campaign=awesome-tech-leadership-jobs) |
 | incident.io | Engineering Manager | London | £125k–£160k | Nov 25 | [Apply](https://jobs.ashbyhq.com/incident/14bea49c-6ab4-4f58-ad07-f41b7c1f7a1e) · [Check my fit](https://jobsglitch.com/jobs/6b0777fb8ad6e6ea71cb1766?utm_source=github&utm_medium=list&utm_campaign=awesome-tech-leadership-jobs) |
