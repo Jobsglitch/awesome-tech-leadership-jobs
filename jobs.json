@@ -1,7 +1,551 @@
 {
   "list": "awesome-tech-leadership-jobs",
-  "generated_at": "2026-12-09T19:29:37+00:00",
+  "generated_at": "2026-12-10T21:27:54+00:00",
   "jobs": [
+    {
+      "id": "6b1b123a94d0fca45ae9e6bc",
+      "company": "Kong",
+      "title": "Software Engineering Manager, Kong Identity",
+      "locations": [
+        "Washington, United States",
+        "Toronto, Canada"
+      ],
+      "countries": [
+        "United States",
+        "Canada"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 200000,
+        "annual_max": 245000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 200000.0,
+        "max": 245000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-10T20:32:53.549",
+      "last_checked_at": "2026-12-10T20:57:30.581",
+      "apply_url": "https://jobs.ashbyhq.com/kong/1323a32b-bb47-4c31-b4e9-f84ba1e82969",
+      "job_url": "https://jobsglitch.com/jobs/6b1b123a94d0fca45ae9e6bc",
+      "source": "ashby"
+    },
+    {
+      "id": "6b1afb5b94d0fca45ae31124",
+      "company": "Divergent",
+      "title": "Director, Factory Reliability Engineering",
+      "locations": [
+        "Torrance, California, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 174050,
+        "annual_max": 322140,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 174050.0,
+        "max": 322140.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-10T18:18:31.000",
+      "last_checked_at": "2026-12-10T19:19:57.720",
+      "apply_url": "https://job-boards.greenhouse.io/divergent/jobs/5505328008",
+      "job_url": "https://jobsglitch.com/jobs/6b1afb5b94d0fca45ae31124",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b1b072094d0fca45ae68f9c",
+      "company": "Plaid",
+      "title": "Engineering Manager - Experience",
+      "locations": [
+        "San Francisco HQ"
+      ],
+      "countries": [
+        "Mexico"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 216000,
+        "annual_max": 291000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 216000.0,
+        "max": 291000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-10T18:07:43.494",
+      "last_checked_at": "2026-12-10T20:10:08.839",
+      "apply_url": "https://jobs.ashbyhq.com/plaid/e9d2fe80-a6b2-4de1-b94e-4fbe023c8efc",
+      "job_url": "https://jobsglitch.com/jobs/6b1b072094d0fca45ae68f9c",
+      "source": "ashby"
+    },
+    {
+      "id": "6b1af41094d0fca45adf90b3",
+      "company": "OpenAI",
+      "title": "Engineering Manager, Infrastructure - Core Experimentation",
+      "locations": [
+        "Seattle"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 401000,
+        "annual_max": 445000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 401000.0,
+        "max": 445000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-10T16:59:33.659",
+      "last_checked_at": "2026-12-10T18:48:55.409",
+      "apply_url": "https://jobs.ashbyhq.com/openai/ffabb49d-c6cd-42c0-829f-d058ff314d47",
+      "job_url": "https://jobsglitch.com/jobs/6b1af41094d0fca45adf90b3",
+      "source": "ashby"
+    },
+    {
+      "id": "6b1b041494d0fca45ae5c92b",
+      "company": "OneStream",
+      "title": "Director, Cloud Engineering",
+      "locations": [
+        "United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 173000,
+        "annual_max": 225000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 173000.0,
+        "max": 225000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-10T15:01:10.000",
+      "last_checked_at": "2026-12-10T19:57:08.819",
+      "apply_url": "https://job-boards.greenhouse.io/onestream/jobs/4533401009",
+      "job_url": "https://jobsglitch.com/jobs/6b1b041494d0fca45ae5c92b",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b1ab76794d0fca45acd2702",
+      "company": "Google",
+      "title": "Software Engineering Manager, Stubby C++",
+      "locations": [
+        "New York, NY, USA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 207000,
+        "annual_max": 300000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 207000.0,
+        "max": 300000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-10T10:39:41.000",
+      "last_checked_at": "2026-12-10T14:31:15.295",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/79091970181341894-software-engineering-manager-stubby-c",
+      "job_url": "https://jobsglitch.com/jobs/6b1ab76794d0fca45acd2702",
+      "source": "google"
+    },
+    {
+      "id": "6b1a7d8ee47e65238a5ef493",
+      "company": "Google",
+      "title": "Software Engineering Manager, Agentic Optimization, Application Observability and Debugging",
+      "locations": [
+        "San Francisco, CA, USA",
+        "San Jose, CA, USA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 207000,
+        "annual_max": 300000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 207000.0,
+        "max": 300000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-10T09:10:37.000",
+      "last_checked_at": "2026-12-10T10:25:05.350",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/107811213898851014-software-engineering-manager-agentic-optimization-application-observability-and-debugging",
+      "job_url": "https://jobsglitch.com/jobs/6b1a7d8ee47e65238a5ef493",
+      "source": "google"
+    },
+    {
+      "id": "6b1a496be47e65238a4de01e",
+      "company": "Anthropic",
+      "title": "Applied AI Engineering Manager, Beneficial Deployments,  Life Sciences (AI in Molecular Design)",
+      "locations": [
+        "San Francisco, CA | New York City, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 320000,
+        "annual_max": 405000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 320000.0,
+        "max": 405000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-10T05:53:17.000",
+      "last_checked_at": "2026-12-10T19:30:35.615",
+      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5506988008",
+      "job_url": "https://jobsglitch.com/jobs/6b1a496be47e65238a4de01e",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b1a41b5e47e65238a4babaa",
+      "company": "NetDocuments",
+      "title": "Senior Manager, Software Engineering",
+      "locations": [
+        "Lehi, Utah, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 190000,
+        "annual_max": 210000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 190000.0,
+        "max": 210000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-10T00:42:26.000",
+      "last_checked_at": "2026-12-10T18:37:59.088",
+      "apply_url": "https://job-boards.greenhouse.io/netdocuments/jobs/5505348008",
+      "job_url": "https://jobsglitch.com/jobs/6b1a41b5e47e65238a4babaa",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b1a2c1ae47e65238a443b8b",
+      "company": "Acquird.io",
+      "title": "Engineering Manager (Ad Tech)",
+      "locations": [
+        "Toronto",
+        "Toronto - Hybrid"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "CAD",
+        "band": "150k-200k",
+        "min": 180000.0,
+        "max": 220000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T23:28:52.499",
+      "last_checked_at": "2026-12-10T18:06:06.705",
+      "apply_url": "https://jobs.ashbyhq.com/acquird/455cc3ad-e5da-4c88-9029-b3c031ef88a6",
+      "job_url": "https://jobsglitch.com/jobs/6b1a2c1ae47e65238a443b8b",
+      "source": "ashby"
+    },
+    {
+      "id": "6b19f6b3e47e65238a324d25",
+      "company": "Snowflake",
+      "title": "Software Engineering Manager - Data Lake",
+      "locations": [
+        "US-WA-Bellevue"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 236000,
+        "annual_max": 339200,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 236000.0,
+        "max": 339200.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T23:18:03.432",
+      "last_checked_at": "2026-12-10T13:14:05.732",
+      "apply_url": "https://jobs.ashbyhq.com/snowflake/adcfbd9c-cd74-42a8-93ba-f0109d8b08f9",
+      "job_url": "https://jobsglitch.com/jobs/6b19f6b3e47e65238a324d25",
+      "source": "ashby"
+    },
+    {
+      "id": "6b1a0bf3e47e65238a394faf",
+      "company": "Dragos",
+      "title": "Engineering Manager, Vulnerability Management",
+      "locations": [
+        "United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 220000,
+        "annual_max": 220000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 220000.0,
+        "max": 220000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T23:02:01.000",
+      "last_checked_at": "2026-12-10T16:03:45.929",
+      "apply_url": "https://job-boards.greenhouse.io/dragos/jobs/5507339008",
+      "job_url": "https://jobsglitch.com/jobs/6b1a0bf3e47e65238a394faf",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b1a1693e47e65238a3cb2d5",
+      "company": "A Place for Mom",
+      "title": "Senior Director of Engineering - Web Platform",
+      "locations": [
+        "New York"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 240000,
+        "annual_max": 245000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 240000.0,
+        "max": 245000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T22:35:57.507",
+      "last_checked_at": "2026-12-10T15:33:54.483",
+      "apply_url": "https://jobs.ashbyhq.com/a-place-for-mom/444deda4-4475-42bd-bfae-f668f3a88ce3",
+      "job_url": "https://jobsglitch.com/jobs/6b1a1693e47e65238a3cb2d5",
+      "source": "ashby"
+    },
+    {
+      "id": "6b1a44cce47e65238a4c7e26",
+      "company": "Parachute Health",
+      "title": "Senior Engineering Manager, Paypals",
+      "locations": [
+        "U.S. Remote"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 260000,
+        "annual_max": 290000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 260000.0,
+        "max": 290000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T22:26:38.000",
+      "last_checked_at": "2026-12-10T18:51:22.172",
+      "apply_url": "https://job-boards.greenhouse.io/parachutehealth/jobs/5322209007",
+      "job_url": "https://jobsglitch.com/jobs/6b1a44cce47e65238a4c7e26",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b19f613e47e65238a321b14",
+      "company": "Verkada",
+      "title": "Engineering Manager, Core Licensing & Devices",
+      "locations": [
+        "San Mateo, CA United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 240000,
+        "annual_max": 300000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 240000.0,
+        "max": 300000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T21:23:18.000",
+      "last_checked_at": "2026-12-10T12:51:16.434",
+      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5322111007",
+      "job_url": "https://jobsglitch.com/jobs/6b19f613e47e65238a321b14",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b19faf3e47e65238a337cb4",
+      "company": "Anterior",
+      "title": "Head of Engineering",
+      "locations": [
+        "New York"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 300000,
+        "annual_max": 400000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 300000.0,
+        "max": 400000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T20:39:10.426",
+      "last_checked_at": "2026-12-10T14:36:11.397",
+      "apply_url": "https://jobs.ashbyhq.com/anterior/263f8caf-993b-4176-b886-71833570cb5e",
+      "job_url": "https://jobsglitch.com/jobs/6b19faf3e47e65238a337cb4",
+      "source": "ashby"
+    },
+    {
+      "id": "6b19c805e47e65238a263f5f",
+      "company": "Shield",
+      "title": "Flight Sciences Engineering Manager, Aerodynamic Design (253)",
+      "locations": [
+        "Seattle, WA, US"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 200448,
+        "annual_max": 260560,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 200448.0,
+        "max": 260560.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T20:34:18.508",
+      "last_checked_at": "2026-12-10T13:34:53.203",
+      "apply_url": "https://jobs.ashbyhq.com/shield/5f51c791-198e-4c74-9d7a-06cb6fc0fe6d",
+      "job_url": "https://jobsglitch.com/jobs/6b19c805e47e65238a263f5f",
+      "source": "ashby"
+    },
+    {
+      "id": "6b19cc09e47e65238a275130",
+      "company": "Rippling",
+      "title": "Engineering Manager, Platform",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 186000,
+        "annual_max": 310000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 186000.0,
+        "max": 310000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T20:17:12.280",
+      "last_checked_at": "2026-12-10T13:13:10.948",
+      "apply_url": "https://ats.rippling.com/rippling/jobs/01c68db6-d1df-4305-aa9a-ee7c92bec0c7",
+      "job_url": "https://jobsglitch.com/jobs/6b19cc09e47e65238a275130",
+      "source": "rippling"
+    },
+    {
+      "id": "6b19d486e47e65238a296e10",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Multi-Agent Systems",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 405000,
+        "annual_max": 485000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 405000.0,
+        "max": 485000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T20:13:46.000",
+      "last_checked_at": "2026-12-10T11:43:04.860",
+      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5505956008",
+      "job_url": "https://jobsglitch.com/jobs/6b19d486e47e65238a296e10",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b19b8e7e47e65238a21f312",
+      "company": "Atom Computing",
+      "title": "Software Engineering Manager",
+      "locations": [
+        "Boulder, CO"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 180000,
+        "annual_max": 220000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 180000.0,
+        "max": 220000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T19:54:47.750",
+      "last_checked_at": "2026-12-10T10:09:27.843",
+      "apply_url": "https://jobs.lever.co/atomcomputing/05525097-c98a-44a0-8c81-966707337a51",
+      "job_url": "https://jobsglitch.com/jobs/6b19b8e7e47e65238a21f312",
+      "source": "lever"
+    },
     {
       "id": "6b19a7f1e47e65238a1c29ff",
       "company": "Databricks",
@@ -24,10 +568,37 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-09T18:10:55.000",
-      "last_checked_at": "2026-12-09T19:11:52.612",
+      "last_checked_at": "2026-12-10T20:46:49.678",
       "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8978977002",
       "job_url": "https://jobsglitch.com/jobs/6b19a7f1e47e65238a1c29ff",
       "source": "greenhouse"
+    },
+    {
+      "id": "6b19d87fe47e65238a2a644e",
+      "company": "Atomic",
+      "title": "VP of Engineering",
+      "locations": [
+        "Remote - US"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 200000,
+        "annual_max": 280000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 200000.0,
+        "max": 280000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T17:42:31.570",
+      "last_checked_at": "2026-12-10T17:09:39.794",
+      "apply_url": "https://jobs.ashbyhq.com/atomic/3f87ac86-4ee5-4f1c-848a-35a8e168dcc4",
+      "job_url": "https://jobsglitch.com/jobs/6b19d87fe47e65238a2a644e",
+      "source": "ashby"
     },
     {
       "id": "6b198789e47e65238a11ae24",
@@ -51,7 +622,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-09T15:34:41.000",
-      "last_checked_at": "2026-12-09T16:53:30.165",
+      "last_checked_at": "2026-12-10T12:46:50.144",
       "apply_url": "https://boards.greenhouse.io/figma/jobs/6283245004?gh_jid=6283245004",
       "job_url": "https://jobsglitch.com/jobs/6b198789e47e65238a11ae24",
       "source": "greenhouse"
@@ -78,18 +649,53 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-09T15:11:42.000",
-      "last_checked_at": "2026-12-09T17:18:29.148",
+      "last_checked_at": "2026-12-10T20:17:24.953",
       "apply_url": "https://www.monks.com/careers/6285110004/job?gh_jid=6285110004",
       "job_url": "https://jobsglitch.com/jobs/6b198d63e47e65238a139cb8",
       "source": "greenhouse"
+    },
+    {
+      "id": "6b1a0936e47e65238a388c11",
+      "company": "All Your BI",
+      "title": "Data Engineering Manager",
+      "locations": [
+        "Remote job",
+        "Rotterdam, Zuid-Holland, Netherlands",
+        "Berlin, Germany",
+        "Amsterdam, Noord-Holland, Netherlands",
+        "Utrecht, Netherlands",
+        "The Hague, Zuid-Holland, Netherlands",
+        "London, Greater London, United Kingdom"
+      ],
+      "countries": [
+        "France",
+        "The Netherlands",
+        "Germany",
+        "United Kingdom"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "EUR",
+        "band": "75k-100k",
+        "min": 92000.0,
+        "max": 105000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T14:54:17.000",
+      "last_checked_at": "2026-12-10T15:37:05.751",
+      "apply_url": "https://allyourbi.recruitee.com/o/data-engineering-manager",
+      "job_url": "https://jobsglitch.com/jobs/6b1a0936e47e65238a388c11",
+      "source": "recruitee"
     },
     {
       "id": "6b1980b7e47e65238a0f91e3",
       "company": "Elastic",
       "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
       "locations": [
-        "Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom",
-        "Greece"
+        "Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom"
       ],
       "countries": [
         "Greece",
@@ -114,7 +720,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-09T14:41:31.000",
-      "last_checked_at": "2026-12-09T16:24:23.359",
+      "last_checked_at": "2026-12-10T21:12:39.316",
       "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827",
       "job_url": "https://jobsglitch.com/jobs/6b1980b7e47e65238a0f91e3",
       "source": "greenhouse"
@@ -141,7 +747,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-09T11:39:13.000",
-      "last_checked_at": "2026-12-09T13:34:33.828",
+      "last_checked_at": "2026-12-10T14:31:15.295",
       "apply_url": "https://www.google.com/about/careers/applications/jobs/results/137762597834236614-software-engineering-manager-kernel-development",
       "job_url": "https://jobsglitch.com/jobs/6b1957e6e47e65238a02637c",
       "source": "google"
@@ -169,36 +775,9 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-09T09:38:28.000",
-      "last_checked_at": "2026-12-09T11:27:39.733",
+      "last_checked_at": "2026-12-10T14:31:15.295",
       "apply_url": "https://www.google.com/about/careers/applications/jobs/results/80858473050317510-senior-staff-software-engineering-manager-threat-intelligence-deepmind",
       "job_url": "https://jobsglitch.com/jobs/6b193a00e47e65238af86095",
-      "source": "google"
-    },
-    {
-      "id": "6b191c59e47e65238aed60e2",
-      "company": "Google",
-      "title": "Staff Software Engineering Manager, Acquisition Engine",
-      "locations": [
-        "San Jose, CA, USA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 207000,
-        "annual_max": 300000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 207000.0,
-        "max": 300000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-09T09:08:05.000",
-      "last_checked_at": "2026-12-09T09:20:09.304",
-      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/90283486723613382-staff-software-engineering-manager-acquisition-engine",
-      "job_url": "https://jobsglitch.com/jobs/6b191c59e47e65238aed60e2",
       "source": "google"
     },
     {
@@ -227,7 +806,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-09T01:32:34.634",
-      "last_checked_at": "2026-12-09T14:48:05.528",
+      "last_checked_at": "2026-12-10T19:18:53.488",
       "apply_url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/f3075d13-887f-4322-aedd-a37e61578c36",
       "job_url": "https://jobsglitch.com/jobs/6b18c004e47e65238ace43e3",
       "source": "ashby"
@@ -254,7 +833,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-09T00:42:31.483",
-      "last_checked_at": "2026-12-09T06:29:01.063",
+      "last_checked_at": "2026-12-10T16:29:35.692",
       "apply_url": "https://jobs.ashbyhq.com/quanta/62d2cd5f-5faf-48ed-ab11-1bd9f22f217e",
       "job_url": "https://jobsglitch.com/jobs/6b18f52de47e65238adf79a6",
       "source": "ashby"
@@ -281,7 +860,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T21:36:04.000",
-      "last_checked_at": "2026-12-09T15:07:37.713",
+      "last_checked_at": "2026-12-10T15:09:25.425",
       "apply_url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8976007002",
       "job_url": "https://jobsglitch.com/jobs/6b18ad46e47e65238ac8198f",
       "source": "greenhouse"
@@ -308,7 +887,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T21:36:01.000",
-      "last_checked_at": "2026-12-09T15:15:48.327",
+      "last_checked_at": "2026-12-10T17:09:56.173",
       "apply_url": "https://job-boards.greenhouse.io/artefact/jobs/8976005002",
       "job_url": "https://jobsglitch.com/jobs/6b18af2ee47e65238ac8af6c",
       "source": "greenhouse"
@@ -335,7 +914,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T21:23:00.944",
-      "last_checked_at": "2026-12-09T04:21:37.201",
+      "last_checked_at": "2026-12-10T14:22:10.751",
       "apply_url": "https://jobs.ashbyhq.com/openly/dad24a00-3e14-4564-839c-7254df61ee6e",
       "job_url": "https://jobsglitch.com/jobs/6b18d751e47e65238ad69ee0",
       "source": "ashby"
@@ -360,7 +939,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T19:33:33.000",
-      "last_checked_at": "2026-12-09T16:02:38.085",
+      "last_checked_at": "2026-12-10T06:47:49.856",
       "apply_url": "https://www.niche.com/about/jobs?gh_jid=6284142004",
       "job_url": "https://jobsglitch.com/jobs/6b18bdace47e65238acd9035",
       "source": "greenhouse"
@@ -387,7 +966,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T19:22:48.000",
-      "last_checked_at": "2026-12-09T08:07:44.015",
+      "last_checked_at": "2026-12-10T12:08:06.953",
       "apply_url": "https://job-boards.greenhouse.io/consensys/jobs/8440271",
       "job_url": "https://jobsglitch.com/jobs/6b185c79e47e65238ab04d77",
       "source": "greenhouse"
@@ -415,7 +994,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T19:12:38.228",
-      "last_checked_at": "2026-12-09T16:55:50.838",
+      "last_checked_at": "2026-12-10T21:10:14.773",
       "apply_url": "https://jobs.ashbyhq.com/hadrian-automation/0dd974b4-7818-4700-b9af-3354600f15da",
       "job_url": "https://jobsglitch.com/jobs/6b18c69ee47e65238ad0b742",
       "source": "ashby"
@@ -442,7 +1021,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T18:30:48.000",
-      "last_checked_at": "2026-12-09T08:54:37.032",
+      "last_checked_at": "2026-12-10T13:47:49.494",
       "apply_url": "https://boards.greenhouse.io/geniussports/jobs/8228615003?gh_jid=8228615003",
       "job_url": "https://jobsglitch.com/jobs/6b1855dee47e65238aad6b31",
       "source": "greenhouse"
@@ -469,7 +1048,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T18:30:28.000",
-      "last_checked_at": "2026-12-09T08:54:37.032",
+      "last_checked_at": "2026-12-10T13:47:49.494",
       "apply_url": "https://boards.greenhouse.io/geniussports/jobs/8228681003?gh_jid=8228681003",
       "job_url": "https://jobsglitch.com/jobs/6b1855dee47e65238aad6b38",
       "source": "greenhouse"
@@ -496,7 +1075,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T18:03:23.000",
-      "last_checked_at": "2026-12-09T19:05:53.945",
+      "last_checked_at": "2026-12-10T11:06:05.631",
       "apply_url": "https://job-boards.greenhouse.io/leagueinc/jobs/6283974004",
       "job_url": "https://jobsglitch.com/jobs/6b188f03e47e65238abeea0a",
       "source": "greenhouse"
@@ -523,37 +1102,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T17:48:07.440",
-      "last_checked_at": "2026-12-09T18:42:26.575",
+      "last_checked_at": "2026-12-10T08:27:42.837",
       "apply_url": "https://jobs.ashbyhq.com/brightwheel/8341689f-a5ba-4586-b866-841a41718f5e",
       "job_url": "https://jobsglitch.com/jobs/6b18a3d6e47e65238ac4e0ae",
       "source": "ashby"
-    },
-    {
-      "id": "6b184c35e47e65238aaa5777",
-      "company": "Google",
-      "title": "Senior Software Engineering Manager, AI/ML, Google Cloud AI",
-      "locations": [
-        "Sunnyvale, CA, USA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 262000,
-        "annual_max": 364000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 262000.0,
-        "max": 364000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-08T17:37:27.000",
-      "last_checked_at": "2026-12-09T07:12:41.598",
-      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/106584365080683206-senior-software-engineering-manager-ai-ml-google-cloud-ai",
-      "job_url": "https://jobsglitch.com/jobs/6b184c35e47e65238aaa5777",
-      "source": "google"
     },
     {
       "id": "6b186ab6e47e65238ab510f8",
@@ -577,7 +1129,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T17:15:54.000",
-      "last_checked_at": "2026-12-09T14:53:45.490",
+      "last_checked_at": "2026-12-10T06:54:00.163",
       "apply_url": "https://job-boards.greenhouse.io/tastylive/jobs/6273991004",
       "job_url": "https://jobsglitch.com/jobs/6b186ab6e47e65238ab510f8",
       "source": "greenhouse"
@@ -604,7 +1156,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T17:15:52.000",
-      "last_checked_at": "2026-12-09T13:22:30.182",
+      "last_checked_at": "2026-12-10T21:23:01.690",
       "apply_url": "https://job-boards.greenhouse.io/tastytrade/jobs/6273990004",
       "job_url": "https://jobsglitch.com/jobs/6b185552e47e65238aad3daa",
       "source": "greenhouse"
@@ -631,7 +1183,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T17:12:34.000",
-      "last_checked_at": "2026-12-09T11:24:00.148",
+      "last_checked_at": "2026-12-10T17:09:32.744",
       "apply_url": "https://job-boards.greenhouse.io/zone5technologies/jobs/5505265008",
       "job_url": "https://jobsglitch.com/jobs/6b188a71e47e65238abdaf3a",
       "source": "greenhouse"
@@ -658,7 +1210,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T16:23:23.125",
-      "last_checked_at": "2026-12-09T17:24:58.766",
+      "last_checked_at": "2026-12-10T17:56:08.343",
       "apply_url": "https://jobs.ashbyhq.com/snowflake/5b9e3174-088d-4531-b018-09e5e521247d",
       "job_url": "https://jobsglitch.com/jobs/6b18377be47e65238aa46067",
       "source": "ashby"
@@ -685,7 +1237,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T15:30:39.000",
-      "last_checked_at": "2026-12-09T12:00:39.957",
+      "last_checked_at": "2026-12-10T19:53:47.284",
       "apply_url": "https://job-boards.greenhouse.io/patientpoint/jobs/4761472005",
       "job_url": "https://jobsglitch.com/jobs/6b18816ce47e65238abb7f13",
       "source": "greenhouse"
@@ -713,7 +1265,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T15:18:56.615",
-      "last_checked_at": "2026-12-09T05:21:13.455",
+      "last_checked_at": "2026-12-10T20:55:50.501",
       "apply_url": "https://jobs.gem.com/daxko/am9icG9zdDqqbC_cO_JID_53_8Tew-03",
       "job_url": "https://jobsglitch.com/jobs/6b18e549e47e65238adae6f0",
       "source": "gem"
@@ -740,7 +1292,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T15:12:31.643",
-      "last_checked_at": "2026-12-09T09:11:38.152",
+      "last_checked_at": "2026-12-10T17:49:46.431",
       "apply_url": "https://jobs.lever.co/bluesight/e199a171-9025-4092-88da-1450c2f3df95",
       "job_url": "https://jobsglitch.com/jobs/6b1867a9e47e65238ab43251",
       "source": "lever"
@@ -767,7 +1319,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T14:24:43.000",
-      "last_checked_at": "2026-12-09T11:10:29.778",
+      "last_checked_at": "2026-12-10T18:46:39.511",
       "apply_url": "https://ats.comparably.com/api/v2/stash/post/8463049:?gh_jid=8463049",
       "job_url": "https://jobsglitch.com/jobs/6b186170e47e65238ab22ba2",
       "source": "greenhouse"
@@ -794,7 +1346,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T14:02:09.000",
-      "last_checked_at": "2026-12-09T15:30:48.849",
+      "last_checked_at": "2026-12-10T16:49:09.676",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8462950",
       "job_url": "https://jobsglitch.com/jobs/6b181cbde47e65238a9bb672",
       "source": "greenhouse"
@@ -821,10 +1373,37 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T03:24:44.196",
-      "last_checked_at": "2026-12-09T09:33:07.610",
+      "last_checked_at": "2026-12-10T18:11:20.049",
       "apply_url": "https://jobs.ashbyhq.com/Envoy/614eb3ea-53d8-4e79-8236-68bc790b498b",
       "job_url": "https://jobsglitch.com/jobs/6b17b99de47e65238a7ade67",
       "source": "ashby"
+    },
+    {
+      "id": "6b185d48e47e65238ab08070",
+      "company": "Amazon.com Services LLC",
+      "title": "Software Engineering Manager, EC2 Pricing Engineering",
+      "locations": [
+        "Seattle, Washington, USA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 184900,
+        "annual_max": 250200,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 184900.0,
+        "max": 250200.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T00:00:00.000",
+      "last_checked_at": "2026-12-10T15:29:30.342",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10622159/software-engineering-manager-ec2-pricing-engineering",
+      "job_url": "https://jobsglitch.com/jobs/6b185d48e47e65238ab08070",
+      "source": "amazon"
     },
     {
       "id": "6b174c67e47e65238a59d792",
@@ -848,7 +1427,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T23:32:37.000",
-      "last_checked_at": "2026-12-09T17:24:22.956",
+      "last_checked_at": "2026-12-10T19:30:35.615",
       "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5504497008",
       "job_url": "https://jobsglitch.com/jobs/6b174c67e47e65238a59d792",
       "source": "greenhouse"
@@ -875,7 +1454,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T22:13:16.000",
-      "last_checked_at": "2026-12-09T06:34:22.405",
+      "last_checked_at": "2026-12-10T12:35:19.941",
       "apply_url": "https://instacart.careers/job/?gh_jid=8458414",
       "job_url": "https://jobsglitch.com/jobs/6b1780b5e47e65238a6a0ef7",
       "source": "greenhouse"
@@ -902,7 +1481,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T21:58:19.000",
-      "last_checked_at": "2026-12-09T05:53:32.643",
+      "last_checked_at": "2026-12-10T14:38:34.596",
       "apply_url": "https://careers.airbnb.com/positions/8407574?gh_jid=8407574",
       "job_url": "https://jobsglitch.com/jobs/6b1756cae47e65238a5cefe1",
       "source": "greenhouse"
@@ -929,9 +1508,36 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T21:05:54.000",
-      "last_checked_at": "2026-12-09T17:41:06.680",
+      "last_checked_at": "2026-12-10T07:26:21.930",
       "apply_url": "https://job-boards.greenhouse.io/aircallioinc/jobs/4535522009",
       "job_url": "https://jobsglitch.com/jobs/6b174ddfe47e65238a5a482a",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b173789e47e65238a545f5b",
+      "company": "Pinterest",
+      "title": "Director of Product Management, Safety",
+      "locations": [
+        "San Francisco, CA, US; Seattle, WA, US; Remote, US"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 228911,
+        "annual_max": 471286,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 228911.0,
+        "max": 471286.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T20:42:00.000",
+      "last_checked_at": "2026-12-10T12:54:40.346",
+      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430338",
+      "job_url": "https://jobsglitch.com/jobs/6b173789e47e65238a545f5b",
       "source": "greenhouse"
     },
     {
@@ -956,9 +1562,36 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T19:17:14.000",
-      "last_checked_at": "2026-12-09T02:52:04.997",
+      "last_checked_at": "2026-12-10T12:03:30.820",
       "apply_url": "https://job-boards.greenhouse.io/valaratomics/jobs/4538603009",
       "job_url": "https://jobsglitch.com/jobs/6b172e82e47e65238a51a2d2",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b19e1a4e47e65238a2caaf1",
+      "company": "Pinterest",
+      "title": "Engineering Manager II, Observability",
+      "locations": [
+        "San Francisco, CA, US; Remote, US"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 177185,
+        "annual_max": 364795,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 177185.0,
+        "max": 364795.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T19:07:24.000",
+      "last_checked_at": "2026-12-10T12:54:40.346",
+      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399949",
+      "job_url": "https://jobsglitch.com/jobs/6b19e1a4e47e65238a2caaf1",
       "source": "greenhouse"
     },
     {
@@ -983,7 +1616,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T18:27:22.626",
-      "last_checked_at": "2026-12-09T15:15:36.330",
+      "last_checked_at": "2026-12-10T19:45:56.735",
       "apply_url": "https://jobs.ashbyhq.com/Snyk/f645ea29-f51c-40dc-b0cc-d5fe0ae3eaa7",
       "job_url": "https://jobsglitch.com/jobs/6b16feb2e47e65238a42b704",
       "source": "ashby"
@@ -1010,7 +1643,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T18:00:30.322",
-      "last_checked_at": "2026-12-09T13:08:59.684",
+      "last_checked_at": "2026-12-10T05:09:08.475",
       "apply_url": "https://jobs.ashbyhq.com/bestow/9d04a633-2328-41f9-82c0-d71cb3a0ec00",
       "job_url": "https://jobsglitch.com/jobs/6b175862e47e65238a5d8b2a",
       "source": "ashby"
@@ -1038,7 +1671,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T17:13:29.350",
-      "last_checked_at": "2026-12-09T10:26:58.313",
+      "last_checked_at": "2026-12-10T14:57:23.159",
       "apply_url": "https://jobs.ashbyhq.com/CloudZero/5da1f260-3f3d-4fa8-8eaf-279911e98301",
       "job_url": "https://jobsglitch.com/jobs/6b174eb0e47e65238a5a8380",
       "source": "ashby"
@@ -1065,7 +1698,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T17:11:38.502",
-      "last_checked_at": "2026-12-09T13:08:59.684",
+      "last_checked_at": "2026-12-10T05:09:08.475",
       "apply_url": "https://jobs.ashbyhq.com/bestow/5ddeb3ba-2915-462a-85de-4fb8bbd3be1d",
       "job_url": "https://jobsglitch.com/jobs/6b175862e47e65238a5d8b31",
       "source": "ashby"
@@ -1095,7 +1728,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T16:28:36.433",
-      "last_checked_at": "2026-12-09T12:08:00.682",
+      "last_checked_at": "2026-12-10T18:11:33.083",
       "apply_url": "https://jobs.ashbyhq.com/applied/121fc081-84be-4c3d-9943-22bc4474123c",
       "job_url": "https://jobsglitch.com/jobs/6b16fdbae47e65238a42687c",
       "source": "ashby"
@@ -1122,7 +1755,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T16:28:18.000",
-      "last_checked_at": "2026-12-09T09:30:40.515",
+      "last_checked_at": "2026-12-10T09:33:22.621",
       "apply_url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72154",
       "job_url": "https://jobsglitch.com/jobs/6b172491e47e65238a4f2e6d",
       "source": "oracle_hcm"
@@ -1150,7 +1783,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T14:25:50.852",
-      "last_checked_at": "2026-12-09T12:05:20.067",
+      "last_checked_at": "2026-12-10T20:05:47.094",
       "apply_url": "https://jobs.ashbyhq.com/radar/596836a4-5e17-4377-bd86-8718baf44fb4",
       "job_url": "https://jobsglitch.com/jobs/6b16d20fe47e65238a359925",
       "source": "ashby"
@@ -1177,7 +1810,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T00:00:00.000",
-      "last_checked_at": "2026-12-08T11:24:31.797",
+      "last_checked_at": "2026-12-10T15:29:30.342",
       "apply_url": "https://www.amazon.jobs/en/jobs/10620628/software-development-manager-aws-analytics-engineering",
       "job_url": "https://jobsglitch.com/jobs/6b1649c4e47e65238a0af25a",
       "source": "amazon"
@@ -1204,7 +1837,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-05T00:24:05.000",
-      "last_checked_at": "2026-12-09T18:11:46.271",
+      "last_checked_at": "2026-12-10T07:23:31.303",
       "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5498542008?gh_jid=5498542008",
       "job_url": "https://jobsglitch.com/jobs/6b139e2d0f261a7383f426e0",
       "source": "greenhouse"
@@ -1231,7 +1864,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T23:34:53.788",
-      "last_checked_at": "2026-12-09T15:54:37.698",
+      "last_checked_at": "2026-12-10T07:54:51.252",
       "apply_url": "https://jobs.ashbyhq.com/endurance-energy/9bd9c56d-475c-40a2-ac80-5bd36642f520",
       "job_url": "https://jobsglitch.com/jobs/6b1373c9b55cab6e801ddcec",
       "source": "ashby"
@@ -1258,7 +1891,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T23:29:20.385",
-      "last_checked_at": "2026-12-09T19:16:29.381",
+      "last_checked_at": "2026-12-10T07:31:08.472",
       "apply_url": "https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
       "job_url": "https://jobsglitch.com/jobs/6b135943b55cab6e801584e2",
       "source": "ashby"
@@ -1287,7 +1920,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T21:30:19.499",
-      "last_checked_at": "2026-12-09T08:39:57.207",
+      "last_checked_at": "2026-12-10T14:16:58.781",
       "apply_url": "https://jobs.ashbyhq.com/headway/64f16aab-5e54-436f-ab1b-c95fa3fb2ffe",
       "job_url": "https://jobsglitch.com/jobs/6b133265b55cab6e800afc95",
       "source": "ashby"
@@ -1314,7 +1947,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T21:13:00.000",
-      "last_checked_at": "2026-12-09T16:03:50.070",
+      "last_checked_at": "2026-12-10T08:04:04.239",
       "apply_url": "https://job-boards.greenhouse.io/paynearmeinc/jobs/4535029009",
       "job_url": "https://jobsglitch.com/jobs/6b138915b55cab6e802599f2",
       "source": "greenhouse"
@@ -1341,7 +1974,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T20:54:52.000",
-      "last_checked_at": "2026-12-09T05:45:28.032",
+      "last_checked_at": "2026-12-10T10:30:38.133",
       "apply_url": "https://coreweave.com/careers/job?4734097006&board=coreweave&gh_jid=4734097006",
       "job_url": "https://jobsglitch.com/jobs/6b133a50b55cab6e800cfe7b",
       "source": "greenhouse"
@@ -1368,7 +2001,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T19:08:22.000",
-      "last_checked_at": "2026-12-09T14:53:45.490",
+      "last_checked_at": "2026-12-10T06:54:00.163",
       "apply_url": "https://job-boards.greenhouse.io/tastylive/jobs/6273988004",
       "job_url": "https://jobsglitch.com/jobs/6b133cf0b55cab6e800d9c6e",
       "source": "greenhouse"
@@ -1395,7 +2028,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T19:08:21.000",
-      "last_checked_at": "2026-12-09T13:22:30.182",
+      "last_checked_at": "2026-12-10T21:23:01.690",
       "apply_url": "https://job-boards.greenhouse.io/tastytrade/jobs/6273987004",
       "job_url": "https://jobsglitch.com/jobs/6b13279a58a48a42197ee7db",
       "source": "greenhouse"
@@ -1422,36 +2055,9 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T15:55:17.261",
-      "last_checked_at": "2026-12-09T13:14:50.429",
+      "last_checked_at": "2026-12-10T14:37:52.425",
       "apply_url": "https://jobs.ashbyhq.com/baseten/114188ad-ce2b-4cbf-afd1-c1ce118dd6b9",
       "job_url": "https://jobsglitch.com/jobs/6b130fd758a48a4219765486",
-      "source": "ashby"
-    },
-    {
-      "id": "6b13038558a48a421971e4e3",
-      "company": "Trainline",
-      "title": "Engineering Manager - TPS",
-      "locations": [
-        "London"
-      ],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": null,
-        "annual_max": null,
-        "currency": "GBP",
-        "band": "100k-150k",
-        "min": 100000.0,
-        "max": 110000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-04T10:56:46.860",
-      "last_checked_at": "2026-12-09T15:29:56.674",
-      "apply_url": "https://jobs.ashbyhq.com/trainline/6c1aa04b-017d-440e-bb55-5a1551c13bd9",
-      "job_url": "https://jobsglitch.com/jobs/6b13038558a48a421971e4e3",
       "source": "ashby"
     },
     {
@@ -1476,7 +2082,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T05:45:31.000",
-      "last_checked_at": "2026-12-09T16:56:20.405",
+      "last_checked_at": "2026-12-10T07:00:58.814",
       "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8444929",
       "job_url": "https://jobsglitch.com/jobs/6b126ce38a6687c231acf22b",
       "source": "greenhouse"
@@ -1530,7 +2136,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T23:13:41.000",
-      "last_checked_at": "2026-12-09T14:25:56.893",
+      "last_checked_at": "2026-12-10T16:00:17.259",
       "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8444076",
       "job_url": "https://jobsglitch.com/jobs/6b120a810cd1cf477ed6b025",
       "source": "greenhouse"
@@ -1557,7 +2163,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T21:23:18.000",
-      "last_checked_at": "2026-12-09T16:24:23.359",
+      "last_checked_at": "2026-12-10T21:12:39.316",
       "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8444035&gh_jid=8444035",
       "job_url": "https://jobsglitch.com/jobs/6b11e316fb3d8cb5d304b138",
       "source": "greenhouse"
@@ -1584,35 +2190,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T21:23:13.000",
-      "last_checked_at": "2026-12-09T16:24:23.359",
+      "last_checked_at": "2026-12-10T21:12:39.316",
       "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8444036&gh_jid=8444036",
       "job_url": "https://jobsglitch.com/jobs/6b11e316fb3d8cb5d304b13b",
       "source": "greenhouse"
-    },
-    {
-      "id": "6b11e188fb3d8cb5d30454ef",
-      "company": "MagicSchool AI",
-      "title": "Head of Engineering",
-      "locations": [
-        "Remote"
-      ],
-      "countries": null,
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 200000,
-        "annual_max": 260000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 200000.0,
-        "max": 260000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-03T21:09:46.163",
-      "last_checked_at": "2026-12-09T11:41:09.189",
-      "apply_url": "https://jobs.ashbyhq.com/magicschool/29e1fd55-f1df-4968-a3d0-36762ae4b090",
-      "job_url": "https://jobsglitch.com/jobs/6b11e188fb3d8cb5d30454ef",
-      "source": "ashby"
     },
     {
       "id": "6b11eb3f0cd1cf477ecdfe33",
@@ -1636,7 +2217,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T21:00:46.000",
-      "last_checked_at": "2026-12-09T14:25:56.893",
+      "last_checked_at": "2026-12-10T16:00:17.259",
       "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8373909",
       "job_url": "https://jobsglitch.com/jobs/6b11eb3f0cd1cf477ecdfe33",
       "source": "greenhouse"
@@ -1665,7 +2246,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T20:53:23.501",
-      "last_checked_at": "2026-12-09T05:49:32.762",
+      "last_checked_at": "2026-12-10T13:13:10.948",
       "apply_url": "https://ats.rippling.com/rippling/jobs/2d295b7b-d8d4-4358-8149-0718d33c677c",
       "job_url": "https://jobsglitch.com/jobs/6b1248418a6687c231a02082",
       "source": "rippling"
@@ -1692,7 +2273,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T18:21:38.431",
-      "last_checked_at": "2026-12-09T07:18:13.394",
+      "last_checked_at": "2026-12-10T14:42:12.592",
       "apply_url": "https://jobs.ashbyhq.com/apex-technology-inc/79c4e137-2541-41a6-b10a-25ed33ae51d6",
       "job_url": "https://jobsglitch.com/jobs/6b11cc13fb3d8cb5d3fe34b3",
       "source": "ashby"
@@ -1719,7 +2300,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T17:40:52.000",
-      "last_checked_at": "2026-12-09T13:56:53.216",
+      "last_checked_at": "2026-12-10T13:58:20.618",
       "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8414302",
       "job_url": "https://jobsglitch.com/jobs/6b11f0ab0cd1cf477ecf8a1d",
       "source": "greenhouse"
@@ -1746,7 +2327,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T17:38:39.000",
-      "last_checked_at": "2026-12-09T13:56:53.216",
+      "last_checked_at": "2026-12-10T13:58:20.618",
       "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8414364",
       "job_url": "https://jobsglitch.com/jobs/6b11f0ab0cd1cf477ecf8a1c",
       "source": "greenhouse"
@@ -1773,7 +2354,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T17:14:15.823",
-      "last_checked_at": "2026-12-09T07:52:13.844",
+      "last_checked_at": "2026-12-10T10:50:24.166",
       "apply_url": "https://jobs.ashbyhq.com/uipath/5bcb660f-696d-4649-a3fd-e91b3addcdea",
       "job_url": "https://jobsglitch.com/jobs/6b11d004fb3d8cb5d3ff66f5",
       "source": "ashby"
@@ -1800,7 +2381,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T17:05:55.000",
-      "last_checked_at": "2026-12-09T05:59:31.584",
+      "last_checked_at": "2026-12-10T10:29:58.649",
       "apply_url": "https://careers.duolingo.com/jobs/8970778002?gh_jid=8970778002",
       "job_url": "https://jobsglitch.com/jobs/6b11dc48fb3d8cb5d302f799",
       "source": "greenhouse"
@@ -1827,7 +2408,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T12:52:19.278",
-      "last_checked_at": "2026-12-09T11:24:29.604",
+      "last_checked_at": "2026-12-10T19:48:17.467",
       "apply_url": "https://jobs.ashbyhq.com/Perk/d2e2545c-67bb-439d-92a6-bb81af428e59",
       "job_url": "https://jobsglitch.com/jobs/6b116b3b63b36febd1b30088",
       "source": "ashby"
@@ -1854,7 +2435,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T12:40:09.287",
-      "last_checked_at": "2026-12-09T15:27:27.430",
+      "last_checked_at": "2026-12-10T17:09:32.959",
       "apply_url": "https://jobs.ashbyhq.com/langchain/33f6d721-f75f-4fcc-8df9-e2a13c018e1c",
       "job_url": "https://jobsglitch.com/jobs/6b11713f63b36febd1b56542",
       "source": "ashby"
@@ -1881,10 +2462,40 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T05:00:00.000",
-      "last_checked_at": "2026-12-09T02:34:13.005",
+      "last_checked_at": "2026-12-10T04:35:19.172",
       "apply_url": "https://careers-virginiahousing.icims.com/jobs/1459/director-of-technology-engineering/job",
       "job_url": "https://jobsglitch.com/jobs/6b12c477606a0fc880ff0774",
       "source": "icims"
+    },
+    {
+      "id": "6b11afddfb3d8cb5d3f41644",
+      "company": "U.S. Bank",
+      "title": "Software Engineering Manager 3",
+      "locations": [
+        "Hopkins, MN",
+        "Atlanta, GA",
+        "Charlotte, NC",
+        "Irving, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 133365,
+        "annual_max": 156900,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 133365.0,
+        "max": 156900.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-03T00:00:00.000",
+      "last_checked_at": "2026-12-04T12:43:53.370",
+      "apply_url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Hopkins-MN/Software-Engineering-Manager-3_2026-0036956-1",
+      "job_url": "https://jobsglitch.com/jobs/6b11afddfb3d8cb5d3f41644",
+      "source": "workday"
     },
     {
       "id": "6b12db3458a48a4219658390",
@@ -1935,40 +2546,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T00:00:00.000",
-      "last_checked_at": "2026-12-08T11:24:31.797",
+      "last_checked_at": "2026-12-10T15:29:30.342",
       "apply_url": "https://www.amazon.jobs/en/jobs/10617424/software-engineering-manager-aws-eks",
       "job_url": "https://jobsglitch.com/jobs/6b120add0cd1cf477ed6cd40",
       "source": "amazon"
-    },
-    {
-      "id": "6b11afddfb3d8cb5d3f41644",
-      "company": "U.S. Bank",
-      "title": "Software Engineering Manager 3",
-      "locations": [
-        "Hopkins, MN",
-        "Atlanta, GA",
-        "Charlotte, NC",
-        "Irving, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 133365,
-        "annual_max": 156900,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 133365.0,
-        "max": 156900.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-03T00:00:00.000",
-      "last_checked_at": "2026-12-04T12:43:53.370",
-      "apply_url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Hopkins-MN/Software-Engineering-Manager-3_2026-0036956-1",
-      "job_url": "https://jobsglitch.com/jobs/6b11afddfb3d8cb5d3f41644",
-      "source": "workday"
     },
     {
       "id": "6b148f29e47e65238a892ecf",
@@ -2050,7 +2631,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T00:00:00.000",
-      "last_checked_at": "2026-12-09T14:11:08.626",
+      "last_checked_at": "2026-12-10T20:20:55.414",
       "apply_url": "https://astrazeneca.eightfold.ai/careers/job/563877691606969",
       "job_url": "https://jobsglitch.com/jobs/6b11feb50cd1cf477ed34f0b",
       "source": "eightfold"
@@ -2077,7 +2658,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T21:16:52.791",
-      "last_checked_at": "2026-12-09T11:42:59.108",
+      "last_checked_at": "2026-12-10T19:43:16.462",
       "apply_url": "https://jobs.ashbyhq.com/traba/8b78fc29-4509-43b8-ae4e-dffa44fd6c54",
       "job_url": "https://jobsglitch.com/jobs/6b10cdc610738c20900e8a18",
       "source": "ashby"
@@ -2104,7 +2685,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T20:37:15.000",
-      "last_checked_at": "2026-12-09T18:10:37.118",
+      "last_checked_at": "2026-12-10T09:28:07.567",
       "apply_url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4526631009",
       "job_url": "https://jobsglitch.com/jobs/6b10a52310738c209002485c",
       "source": "greenhouse"
@@ -2131,7 +2712,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T19:21:43.000",
-      "last_checked_at": "2026-12-09T01:40:39.903",
+      "last_checked_at": "2026-12-10T11:56:31.607",
       "apply_url": "https://www.zoro.com/careers/jobs?gh_jid=4733423006",
       "job_url": "https://jobsglitch.com/jobs/6b10ac4810738c2090043d75",
       "source": "greenhouse"
@@ -2158,7 +2739,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T19:15:24.000",
-      "last_checked_at": "2026-12-09T16:56:20.405",
+      "last_checked_at": "2026-12-10T07:00:58.814",
       "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8438760",
       "job_url": "https://jobsglitch.com/jobs/6b108110bbdea8a71e7a265c",
       "source": "greenhouse"
@@ -2185,7 +2766,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T18:55:08.665",
-      "last_checked_at": "2026-12-09T13:28:39.799",
+      "last_checked_at": "2026-12-10T21:21:30.860",
       "apply_url": "https://jobs.ashbyhq.com/Strava/c0d46e92-e911-45d4-aee0-232ef285a0be",
       "job_url": "https://jobsglitch.com/jobs/6b108c83bbdea8a71e7e6bbd",
       "source": "ashby"
@@ -2212,7 +2793,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T18:10:51.000",
-      "last_checked_at": "2026-12-09T15:14:06.447",
+      "last_checked_at": "2026-12-10T07:14:20.524",
       "apply_url": "https://job-boards.greenhouse.io/hevenaerotech/jobs/4525190009",
       "job_url": "https://jobsglitch.com/jobs/6b106d771445b104df01978c",
       "source": "greenhouse"
@@ -2239,7 +2820,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T18:03:28.453",
-      "last_checked_at": "2026-12-09T15:29:36.510",
+      "last_checked_at": "2026-12-10T03:59:48.657",
       "apply_url": "https://jobs.ashbyhq.com/nooks/e9a8bcaa-a0fb-40c4-a515-49e5488ea547",
       "job_url": "https://jobsglitch.com/jobs/6b10756bbbdea8a71e769b09",
       "source": "ashby"
@@ -2266,7 +2847,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T17:26:42.000",
-      "last_checked_at": "2026-12-09T09:30:40.515",
+      "last_checked_at": "2026-12-10T09:33:22.621",
       "apply_url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74776",
       "job_url": "https://jobsglitch.com/jobs/6b106ffabbdea8a71e75188e",
       "source": "oracle_hcm"
@@ -2293,7 +2874,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T16:27:30.000",
-      "last_checked_at": "2026-12-09T07:45:15.292",
+      "last_checked_at": "2026-12-10T09:51:07.181",
       "apply_url": "https://careers.toasttab.com/jobs?gh_jid=8403418",
       "job_url": "https://jobsglitch.com/jobs/6b1065601445b104dffe8f45",
       "source": "greenhouse"
@@ -2318,7 +2899,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T16:00:12.928",
-      "last_checked_at": "2026-12-09T04:27:07.094",
+      "last_checked_at": "2026-12-10T12:27:25.147",
       "apply_url": "https://jobs.ashbyhq.com/WunderGraph/79e3f9ed-e998-46c4-88ef-5d02dbb22840",
       "job_url": "https://jobsglitch.com/jobs/6b1062631445b104dffda852",
       "source": "ashby"
@@ -2345,7 +2926,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T15:22:27.000",
-      "last_checked_at": "2026-12-09T09:33:38.974",
+      "last_checked_at": "2026-12-10T11:15:38.604",
       "apply_url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6274146004",
       "job_url": "https://jobsglitch.com/jobs/6b1042a21445b104dff3aabe",
       "source": "greenhouse"
@@ -2372,7 +2953,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T12:48:50.621",
-      "last_checked_at": "2026-12-09T10:35:10.487",
+      "last_checked_at": "2026-12-10T09:05:17.003",
       "apply_url": "https://zincwork.pinpointhq.com/en/postings/2a1ad7b0-5871-4628-93ac-8a75e7835771",
       "job_url": "https://jobsglitch.com/jobs/6b1013b31445b104dfe17d7d",
       "source": "pinpoint"
@@ -2399,7 +2980,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T03:24:52.000",
-      "last_checked_at": "2026-12-09T12:02:41.935",
+      "last_checked_at": "2026-12-10T12:51:16.434",
       "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313915007",
       "job_url": "https://jobsglitch.com/jobs/6b0f9709cd9baf68ca25ad24",
       "source": "greenhouse"
@@ -2430,7 +3011,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T00:05:19.615",
-      "last_checked_at": "2026-12-09T11:57:59.742",
+      "last_checked_at": "2026-12-10T17:32:07.948",
       "apply_url": "https://jobs.ashbyhq.com/Lambda/ffa7f597-3138-40b9-8144-564d8b739ab0",
       "job_url": "https://jobsglitch.com/jobs/6b0f7ca1cd9baf68ca1c1a76",
       "source": "ashby"
@@ -2457,37 +3038,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T00:04:29.000",
-      "last_checked_at": "2026-12-09T10:21:58.845",
+      "last_checked_at": "2026-12-10T18:30:53.830",
       "apply_url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6227003004",
       "job_url": "https://jobsglitch.com/jobs/6b0f8bf5cd9baf68ca21ad56",
       "source": "greenhouse"
-    },
-    {
-      "id": "6b10e07610738c20901546ee",
-      "company": "Grainger Businesses",
-      "title": "Software Engineering Manager",
-      "locations": [
-        "CHICAGO, IL, US"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 134100,
-        "annual_max": 223500,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 134100.0,
-        "max": 223500.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-09T12:54:52.168",
-      "apply_url": "https://jobs.grainger.com/job/CHICAGO-Software-Engineering-Manager-IL-60654-4203/1455362800/",
-      "job_url": "https://jobsglitch.com/jobs/6b10e07610738c20901546ee",
-      "source": "successfactors"
     },
     {
       "id": "6b10b98510738c209007f1ab",
@@ -2515,6 +3069,33 @@
       "apply_url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/DevOps-Engineering-Manager_R-10392874",
       "job_url": "https://jobsglitch.com/jobs/6b10b98510738c209007f1ab",
       "source": "workday"
+    },
+    {
+      "id": "6b10e07610738c20901546ee",
+      "company": "Grainger Businesses",
+      "title": "Software Engineering Manager",
+      "locations": [
+        "CHICAGO, IL, US"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 134100,
+        "annual_max": 223500,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 134100.0,
+        "max": 223500.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T00:00:00.000",
+      "last_checked_at": "2026-12-10T13:43:27.792",
+      "apply_url": "https://jobs.grainger.com/job/CHICAGO-Software-Engineering-Manager-IL-60654-4203/1455362800/",
+      "job_url": "https://jobsglitch.com/jobs/6b10e07610738c20901546ee",
+      "source": "successfactors"
     },
     {
       "id": "6b119763fb3d8cb5d3ec8094",
@@ -2592,7 +3173,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T20:10:44.391",
-      "last_checked_at": "2026-12-09T12:24:00.831",
+      "last_checked_at": "2026-12-10T18:02:16.231",
       "apply_url": "https://jobs.lever.co/atomcomputing/47953d79-a4ef-401c-b5e9-90e986eebf23",
       "job_url": "https://jobsglitch.com/jobs/6b0f605c7f80881422b9c5a0",
       "source": "lever"
@@ -2619,7 +3200,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T19:41:40.000",
-      "last_checked_at": "2026-12-09T11:57:59.735",
+      "last_checked_at": "2026-12-10T13:36:47.571",
       "apply_url": "https://job-boards.greenhouse.io/tenableinc/jobs/5497856008",
       "job_url": "https://jobsglitch.com/jobs/6b0f541e7f80881422b6a3a8",
       "source": "greenhouse"
@@ -2647,7 +3228,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T14:28:14.000",
-      "last_checked_at": "2026-12-09T14:17:20.833",
+      "last_checked_at": "2026-12-10T20:29:59.548",
       "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352155",
       "job_url": "https://jobsglitch.com/jobs/6b1962efe47e65238a063fa8",
       "source": "oracle_hcm"
@@ -2674,7 +3255,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T14:04:13.000",
-      "last_checked_at": "2026-12-09T16:54:49.271",
+      "last_checked_at": "2026-12-10T08:55:06.137",
       "apply_url": "https://tulip.co/careers/job-posting/?gh_jid=8220886003",
       "job_url": "https://jobsglitch.com/jobs/6b0ed8da03c50d0f5b421e96",
       "source": "greenhouse"
@@ -2699,7 +3280,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T13:53:53.910",
-      "last_checked_at": "2026-12-09T13:06:59.774",
+      "last_checked_at": "2026-12-10T15:37:14.623",
       "apply_url": "https://jobs.ashbyhq.com/Second-Front-Systems/9226400a-1362-48a9-a18c-102a63276e00",
       "job_url": "https://jobsglitch.com/jobs/6b0ef1d67f8088142293009e",
       "source": "ashby"
@@ -2808,7 +3389,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T23:42:24.427",
-      "last_checked_at": "2026-12-09T13:28:39.799",
+      "last_checked_at": "2026-12-10T21:21:30.860",
       "apply_url": "https://jobs.ashbyhq.com/Strava/5fefe87f-4993-4290-a36e-0c97c5385522",
       "job_url": "https://jobsglitch.com/jobs/6b0e4bc8e612ad60d2133615",
       "source": "ashby"
@@ -2835,37 +3416,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T21:20:47.000",
-      "last_checked_at": "2026-12-09T08:14:38.648",
+      "last_checked_at": "2026-12-10T14:34:36.089",
       "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351373",
       "job_url": "https://jobsglitch.com/jobs/6b0e630f02b6faef743f3c59",
       "source": "oracle_hcm"
-    },
-    {
-      "id": "6b0e20f5e612ad60d20a57ff",
-      "company": "Anthropic",
-      "title": "Engineering Manager, Engineering Trust",
-      "locations": [
-        "San Francisco, CA | New York City, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 405000,
-        "annual_max": 485000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 405000.0,
-        "max": 485000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-30T21:19:20.000",
-      "last_checked_at": "2026-12-09T06:34:46.003",
-      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5492812008",
-      "job_url": "https://jobsglitch.com/jobs/6b0e20f5e612ad60d20a57ff",
-      "source": "greenhouse"
     },
     {
       "id": "6b0e1d14e612ad60d2094fff",
@@ -2889,233 +3443,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T18:25:19.000",
-      "last_checked_at": "2026-12-09T14:08:00.490",
+      "last_checked_at": "2026-12-10T18:38:28.995",
       "apply_url": "https://job-boards.greenhouse.io/litify/jobs/8430317",
       "job_url": "https://jobsglitch.com/jobs/6b0e1d14e612ad60d2094fff",
       "source": "greenhouse"
-    },
-    {
-      "id": "6b0de6a4e612ad60d201079b",
-      "company": "Suno",
-      "title": "Engineering Manager, Artists & Creators",
-      "locations": [
-        "Los Angeles"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 277000,
-        "annual_max": 363000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 277000.0,
-        "max": 363000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-30T17:22:21.717",
-      "last_checked_at": "2026-12-09T18:45:47.218",
-      "apply_url": "https://jobs.ashbyhq.com/suno/eae5f80f-da2e-4f51-b07e-bfa3c6d816aa",
-      "job_url": "https://jobsglitch.com/jobs/6b0de6a4e612ad60d201079b",
-      "source": "ashby"
-    },
-    {
-      "id": "6b0e175fe612ad60d2085e81",
-      "company": "Obviant",
-      "title": "Senior Engineering Manager",
-      "locations": [
-        "Arlington"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 180000,
-        "annual_max": 220000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 180000.0,
-        "max": 220000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-30T16:43:34.888",
-      "last_checked_at": "2026-12-09T15:30:06.729",
-      "apply_url": "https://jobs.ashbyhq.com/obviant/f5fa557e-48ae-415f-b5b7-c912b20a0dd9",
-      "job_url": "https://jobsglitch.com/jobs/6b0e175fe612ad60d2085e81",
-      "source": "ashby"
-    },
-    {
-      "id": "6b0dc39d54596e22c769e878",
-      "company": "Motive",
-      "title": "Engineering Manager, Platform",
-      "locations": [
-        "Hybrid - Seattle"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 218000,
-        "annual_max": 270000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 218000.0,
-        "max": 270000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-30T15:50:18.000",
-      "last_checked_at": "2026-12-09T15:53:30.654",
-      "apply_url": "https://job-boards.greenhouse.io/gomotive/jobs/8965233002",
-      "job_url": "https://jobsglitch.com/jobs/6b0dc39d54596e22c769e878",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b0d5b235d0cdf7dec0a8202",
-      "company": "Perplexity",
-      "title": "Engineering Manager (Agent Engine)",
-      "locations": [
-        "San Francisco"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 300000,
-        "annual_max": 485000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 300000.0,
-        "max": 485000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-30T05:51:10.561",
-      "last_checked_at": "2026-12-09T06:29:31.722",
-      "apply_url": "https://jobs.ashbyhq.com/Perplexity/9f00b1f1-f32c-40ec-a513-bed3a3c6da8d",
-      "job_url": "https://jobsglitch.com/jobs/6b0d5b235d0cdf7dec0a8202",
-      "source": "ashby"
-    },
-    {
-      "id": "6b1610b1e47e65238afa1ed9",
-      "company": "LawnStarter",
-      "title": "Software Engineering Manager",
-      "locations": [
-        "Remote",
-        "Brazil",
-        "São Paulo, Brazil",
-        "Rio de Janeiro, Brazil",
-        "Belo Horizonte, Minas Gerais, Brazil",
-        "Curitiba, Paraná, Brazil",
-        "Florianópolis, Santa Catarina, Brazil"
-      ],
-      "countries": [
-        "Brazil"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 120000,
-        "annual_max": 140000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 120000.0,
-        "max": 140000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-30T00:00:00.000",
-      "last_checked_at": "2026-12-09T17:41:38.850",
-      "apply_url": "https://apply.workable.com/j/EA9E16EFE6",
-      "job_url": "https://jobsglitch.com/jobs/6b1610b1e47e65238afa1ed9",
-      "source": "workable"
-    },
-    {
-      "id": "6b0e214fe612ad60d20a7013",
-      "company": "Hp",
-      "title": "Software Engineering Manager – Poly OS (Android & Linux)",
-      "locations": [
-        "Austin, Texas, United States of America"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 130700,
-        "annual_max": 205200,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 130700.0,
-        "max": 205200.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-30T00:00:00.000",
-      "last_checked_at": "2026-12-06T22:45:30.613",
-      "apply_url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Austin-Texas-United-States-of-America/Manager--Software-Applications_3167423-2",
-      "job_url": "https://jobsglitch.com/jobs/6b0e214fe612ad60d20a7013",
-      "source": "workday"
-    },
-    {
-      "id": "6b0ec09803c50d0f5b33d8d6",
-      "company": "Hpe",
-      "title": "Software Engineering Manager",
-      "locations": [
-        "Westford, Massachusetts, United States of America"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 187000,
-        "annual_max": 355000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 187000.0,
-        "max": 355000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-30T00:00:00.000",
-      "last_checked_at": "2026-12-02T01:13:28.164",
-      "apply_url": "https://hpe.wd5.myworkdayjobs.com/ACJobSite/job/Westford-Massachusetts-United-States-of-America/Software-Engineering-Manager_1218692-1",
-      "job_url": "https://jobsglitch.com/jobs/6b0ec09803c50d0f5b33d8d6",
-      "source": "workday"
-    },
-    {
-      "id": "6b0ec80603c50d0f5b3800a2",
-      "company": "Truist Bank",
-      "title": "Software Engineering Manager",
-      "locations": [
-        "Raleigh, NC",
-        "Richmond, VA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 125000,
-        "annual_max": 175000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 125000.0,
-        "max": 175000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-30T00:00:00.000",
-      "last_checked_at": "2026-12-01T13:13:46.287",
-      "apply_url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Raleigh-NC/Software-Engineering-Manager_R0122294",
-      "job_url": "https://jobsglitch.com/jobs/6b0ec80603c50d0f5b3800a2",
-      "source": "workday"
     },
     {
       "id": "6b0efd467f80881422984607",
@@ -3166,7 +3497,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T00:00:00.000",
-      "last_checked_at": "2026-12-09T04:10:08.107",
+      "last_checked_at": "2026-12-10T06:45:30.131",
       "apply_url": "https://digitalharborfoundation.applytojob.com/apply/EbJPPQQTOV/Chief-Technology-Officer",
       "job_url": "https://jobsglitch.com/jobs/6b0ee6807f808814228e4dca",
       "source": "jazzhr"
@@ -3193,7 +3524,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-29T18:49:26.000",
-      "last_checked_at": "2026-12-09T18:34:38.461",
+      "last_checked_at": "2026-12-10T09:16:36.617",
       "apply_url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8427850",
       "job_url": "https://jobsglitch.com/jobs/6b0c756ad6cb5413858d2492",
       "source": "greenhouse"
@@ -3220,7 +3551,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T17:57:46.232",
-      "last_checked_at": "2026-12-09T16:55:50.838",
+      "last_checked_at": "2026-12-10T21:10:14.773",
       "apply_url": "https://jobs.ashbyhq.com/hadrian-automation/9aabb2ce-169b-4552-a28d-8c5bda0f6b0f",
       "job_url": "https://jobsglitch.com/jobs/6b0747428ad6e6ea71c1b430",
       "source": "ashby"
@@ -3247,7 +3578,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T11:15:38.773",
-      "last_checked_at": "2026-12-09T09:58:18.023",
+      "last_checked_at": "2026-12-10T11:14:17.350",
       "apply_url": "https://jobs.ashbyhq.com/quantexa/e829a2a3-1d88-42b6-a267-69ba99dc3917",
       "job_url": "https://jobsglitch.com/jobs/6b06c605af399ddda2d9bf9e",
       "source": "ashby"
@@ -3274,7 +3605,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T01:34:05.000",
-      "last_checked_at": "2026-12-09T16:57:43.562",
+      "last_checked_at": "2026-12-10T18:38:01.299",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8376163",
       "job_url": "https://jobsglitch.com/jobs/6b066a0ab9a4655bbcc6f724",
       "source": "greenhouse"
@@ -3301,7 +3632,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T21:44:58.000",
-      "last_checked_at": "2026-12-09T09:49:51.143",
+      "last_checked_at": "2026-12-10T11:45:42.103",
       "apply_url": "https://careers.formlabs.com/job/8415340/apply/?gh_jid=8415340",
       "job_url": "https://jobsglitch.com/jobs/6b062f8be1f561eb4b26d980",
       "source": "greenhouse"
@@ -3328,7 +3659,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T21:34:04.884",
-      "last_checked_at": "2026-12-09T06:48:22.549",
+      "last_checked_at": "2026-12-10T14:48:42.519",
       "apply_url": "https://jobs.ashbyhq.com/salient/5a4ebb2f-4438-4d40-b63a-1be174612b39",
       "job_url": "https://jobsglitch.com/jobs/6b06371413303eeba988b9f5",
       "source": "ashby"
@@ -3355,7 +3686,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T18:57:09.000",
-      "last_checked_at": "2026-12-09T18:34:38.461",
+      "last_checked_at": "2026-12-10T09:16:36.617",
       "apply_url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8414818",
       "job_url": "https://jobsglitch.com/jobs/6b061e76e1f561eb4b21d3f5",
       "source": "greenhouse"
@@ -3382,7 +3713,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T03:31:25.309",
-      "last_checked_at": "2026-12-09T05:35:30.481",
+      "last_checked_at": "2026-12-10T13:06:00.947",
       "apply_url": "https://urrly.breezy.hr/p/fc3e5406b048-chief-technology-officer-cto-healthcare-ai-platform",
       "job_url": "https://jobsglitch.com/jobs/6b0698a8b9a4655bbcd69b3d",
       "source": "breezyhr"
@@ -3436,7 +3767,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T17:21:39.872",
-      "last_checked_at": "2026-12-09T02:33:04.256",
+      "last_checked_at": "2026-12-10T09:03:45.881",
       "apply_url": "https://jobs.lever.co/charmindustrial/6f5c1333-8683-4083-bb65-b6fabd574366",
       "job_url": "https://jobsglitch.com/jobs/6b053c1a69b03041db9cd3e9",
       "source": "lever"
@@ -3463,7 +3794,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T16:12:46.874",
-      "last_checked_at": "2026-12-09T10:38:48.368",
+      "last_checked_at": "2026-12-10T17:24:24.473",
       "apply_url": "https://jobs.ashbyhq.com/rundoo/bfc9214a-db2a-4186-b6fb-7a4819e31720",
       "job_url": "https://jobsglitch.com/jobs/6b04d1eb535f54e954c3bbdb",
       "source": "ashby"
@@ -3518,7 +3849,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-21T00:29:50.519",
-      "last_checked_at": "2026-12-09T14:35:18.342",
+      "last_checked_at": "2026-12-10T18:56:48.870",
       "apply_url": "https://jobs.lever.co/lyrahealth/a5d2473e-6975-4603-9c82-722a906b5778",
       "job_url": "https://jobsglitch.com/jobs/6b01099cc626fc9d72ba2754",
       "source": "lever"
@@ -3545,7 +3876,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-20T17:57:44.165",
-      "last_checked_at": "2026-12-09T16:22:29.000",
+      "last_checked_at": "2026-12-10T20:52:58.608",
       "apply_url": "https://jobs.ashbyhq.com/meridianlink/b81d3423-bb51-4e88-99ec-18fab781c8c1",
       "job_url": "https://jobsglitch.com/jobs/6b00f28ec626fc9d72b55aa6",
       "source": "ashby"
@@ -3599,7 +3930,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-19T00:00:00.000",
-      "last_checked_at": "2026-12-09T01:12:20.433",
+      "last_checked_at": "2026-12-10T01:41:20.307",
       "apply_url": "https://astrazeneca.eightfold.ai/careers/job/563877689224450",
       "job_url": "https://jobsglitch.com/jobs/6b0d3cd8e2b6a8273002c09f",
       "source": "eightfold"
@@ -3627,7 +3958,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-18T21:28:07.138",
-      "last_checked_at": "2026-12-09T05:49:32.762",
+      "last_checked_at": "2026-12-10T13:13:10.948",
       "apply_url": "https://ats.rippling.com/rippling/jobs/5ce67816-df4b-414d-98c2-58484a285af4",
       "job_url": "https://jobsglitch.com/jobs/6b0f17a27f80881422a430da",
       "source": "rippling"
@@ -3654,7 +3985,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-18T19:15:57.000",
-      "last_checked_at": "2026-12-09T13:25:40.041",
+      "last_checked_at": "2026-12-10T05:25:48.807",
       "apply_url": "https://job-boards.greenhouse.io/ruggable/jobs/8208559003",
       "job_url": "https://jobsglitch.com/jobs/6afe256174be5ce36eccc1fe",
       "source": "greenhouse"
@@ -3688,7 +4019,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-18T17:24:47.593",
-      "last_checked_at": "2026-12-09T09:22:36.662",
+      "last_checked_at": "2026-12-10T15:08:13.685",
       "apply_url": "https://jobs.ashbyhq.com/PAR%20Technology/2c689a7a-54a7-4dd0-babd-4f9ff518818d",
       "job_url": "https://jobsglitch.com/jobs/6afde8d174be5ce36ebffbed",
       "source": "ashby"
@@ -3715,7 +4046,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-18T15:27:47.284",
-      "last_checked_at": "2026-12-08T19:36:39.244",
+      "last_checked_at": "2026-12-10T19:36:49.410",
       "apply_url": "https://reveleer.breezy.hr/p/403539da7f1b-director-ai-product-management",
       "job_url": "https://jobsglitch.com/jobs/6aff6922ef67776c32d6bf40",
       "source": "breezyhr"
@@ -3742,7 +4073,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-17T21:03:23.665",
-      "last_checked_at": "2026-12-09T17:03:24.694",
+      "last_checked_at": "2026-12-10T09:55:45.800",
       "apply_url": "https://aroma360.breezy.hr/p/4ae535f1744a-chief-technology-officer",
       "job_url": "https://jobsglitch.com/jobs/6aff7775ef67776c32dd3c04",
       "source": "breezyhr"
@@ -3769,7 +4100,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-16T21:15:37.000",
-      "last_checked_at": "2026-12-09T13:55:21.336",
+      "last_checked_at": "2026-12-10T08:48:55.982",
       "apply_url": "https://job-boards.greenhouse.io/onetrust/jobs/8394217",
       "job_url": "https://jobsglitch.com/jobs/6afba30560e7e1f87630a8ec",
       "source": "greenhouse"
@@ -3796,7 +4127,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-16T21:11:23.000",
-      "last_checked_at": "2026-12-09T13:55:21.336",
+      "last_checked_at": "2026-12-10T08:48:55.982",
       "apply_url": "https://job-boards.greenhouse.io/onetrust/jobs/8328582",
       "job_url": "https://jobsglitch.com/jobs/6afba30560e7e1f87630a8ed",
       "source": "greenhouse"
@@ -3823,7 +4154,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-16T19:55:14.000",
-      "last_checked_at": "2026-12-09T12:54:19.610",
+      "last_checked_at": "2026-12-10T17:24:45.779",
       "apply_url": "https://www.stitchfix.com/careers/jobs?gh_jid=8256674&gh_jid=8256674",
       "job_url": "https://jobsglitch.com/jobs/6afbc29860e7e1f876386ace",
       "source": "greenhouse"
@@ -3850,7 +4181,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-16T19:52:15.383",
-      "last_checked_at": "2026-12-09T06:17:00.938",
+      "last_checked_at": "2026-12-10T08:37:43.878",
       "apply_url": "https://jobs.ashbyhq.com/Blackpoint%20Cyber/7fe3cf7c-540d-4b22-8366-300ec0feb356",
       "job_url": "https://jobsglitch.com/jobs/6afc17ea60e7e1f87651d20c",
       "source": "ashby"
@@ -3875,7 +4206,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-16T14:22:37.000",
-      "last_checked_at": "2026-12-09T09:31:49.009",
+      "last_checked_at": "2026-12-10T14:32:21.545",
       "apply_url": "https://job-boards.greenhouse.io/iovancebiotherapeutics/jobs/5480083008",
       "job_url": "https://jobsglitch.com/jobs/6afb37df60e7e1f876258aee",
       "source": "greenhouse"
@@ -3902,7 +4233,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-15T19:57:31.441",
-      "last_checked_at": "2026-12-09T02:10:40.972",
+      "last_checked_at": "2026-12-10T02:10:46.385",
       "apply_url": "https://join.com/companies/imagetwin/16954919-head-of-engineering-hands-on-fullstack",
       "job_url": "https://jobsglitch.com/jobs/6b0ab63edffe4ca81c04a2fc",
       "source": "join_com"
@@ -3927,7 +4258,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-15T16:58:04.519",
-      "last_checked_at": "2026-12-09T04:30:18.152",
+      "last_checked_at": "2026-12-10T12:30:45.489",
       "apply_url": "https://jobs.ashbyhq.com/sunset/0793731f-4997-46ea-ad5e-2f4134520a1e",
       "job_url": "https://jobsglitch.com/jobs/6afa8d7064d46c1ef1fee527",
       "source": "ashby"
@@ -3954,7 +4285,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-12T16:20:53.000",
-      "last_checked_at": "2026-12-09T05:18:09.979",
+      "last_checked_at": "2026-12-09T23:18:15.630",
       "apply_url": "https://harmonyinsurance.recruitee.com/o/chief-technology-officer-cto",
       "job_url": "https://jobsglitch.com/jobs/6b097c1a338217d7eab4e777",
       "source": "recruitee"
@@ -4035,59 +4366,6 @@
       "apply_url": "https://jobs.lever.co/spotify/2c51f265-b95b-4b47-b467-e0fdc7744b5c",
       "job_url": "https://jobsglitch.com/jobs/6afb932460e7e1f8762bad4b",
       "source": "lever"
-    },
-    {
-      "id": "6b11dc8efb3d8cb5d30311c3",
-      "company": "SambaNova",
-      "title": "Director of Compiler Engineering",
-      "locations": [
-        "Austin, Texas, United States; San Jose, California, United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 250000,
-        "annual_max": 350000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 250000.0,
-        "max": 350000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-10T17:57:43.000",
-      "last_checked_at": "2026-12-09T10:21:58.845",
-      "apply_url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6211459004",
-      "job_url": "https://jobsglitch.com/jobs/6b11dc8efb3d8cb5d30311c3",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6afaea564a5901cba78e9d65",
-      "company": "Agilent",
-      "title": "Director of Software Engineering",
-      "locations": [
-        "US-CA-Santa Clara",
-        "Option to Work Remote in United States"
-      ],
-      "countries": null,
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 184800,
-        "annual_max": 346500,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 184800.0,
-        "max": 346500.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-10T00:00:00.000",
-      "last_checked_at": "2026-12-01T15:02:35.318",
-      "apply_url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Director-of-Software-Engineering_4040780",
-      "job_url": "https://jobsglitch.com/jobs/6afaea564a5901cba78e9d65",
-      "source": "workday"
     }
   ]
 }
