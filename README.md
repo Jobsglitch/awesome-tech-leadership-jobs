@@ -1,3 +1,5 @@
+**This list is no longer updated** and the repository is archived. Live, searchable jobs read from employers' own hiring systems are at [jobsglitch.com](https://jobsglitch.com/jobs?utm_source=github&utm_medium=archived-list&utm_campaign=awesome-tech-leadership-jobs). New grad and entry-level US tech jobs: [Jobsglitch/new-grad-tech-jobs-usa](https://github.com/Jobsglitch/new-grad-tech-jobs-usa).
+
 # Awesome tech leadership jobs: engineering and product leaders, with posted pay
 
 Engineering manager, director, head of engineering or product, VP, CTO and CPO roles where the employer states the pay, taken from companies' own career pages and rebuilt every day. Closed roles drop off.
